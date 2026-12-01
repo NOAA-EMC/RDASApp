@@ -5,7 +5,7 @@
   hx=14,hy=14,hz=6,p=2,
 !
   mgbf_line=.true., mgbf_proc=5,
-  lm_a=65,lm=30,km2=0,km3=6,
+  lm_a=65,lm=30,km2=0,km3=1,
   coef_normalization_const=1.946,
   dir_coef_normalization="./mgbf_na6km_p1936_dbz_norm_profiles"
   l_vert_stretched_filtgrid=.false.,

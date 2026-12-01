@@ -238,7 +238,7 @@ static_weight: 0.2
 ensemble_weight: 0.8
 
 # MGBF localization on a rotated lon-lat filter grid (same rotation as the gsibec grid)
-mgbf_init_nml: dupvar_mgbf_na6km_p1936_init.nml
+mgbf_init_nml: mgbf_na6km_p1936_init.nml
 mgbf_nx: 1232
 mgbf_ny: 1232
 mgbf_x_start: -60.0310278618037
