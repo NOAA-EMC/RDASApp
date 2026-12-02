@@ -135,5 +135,21 @@ components:
          inverse interpolator:
            local interpolator type: oops unstructured grid interpolator
            regional nn fill distance in km: 800
+{#- The MGBF namelists for this template are set up for the duplicate variables outer block
+    (km3=1 per group, readin_ivargroup=1,2), so mgbf_variable_groupings is required. Jinja has
+    no raise statement: referencing the undefined name below makes JCB (StrictUndefined) stop
+    with this name in the error message. #}
+{% if mgbf_variable_groupings is not defined or mgbf_variable_groupings | length == 0 %}
+{{ ERROR_mgbf_variable_groupings_must_be_defined_for_duplicate_variables_MGBF_localization }}
+{% endif %}
+      # The last entry is the outermost block (model side): its adjoint sums each group's variables into one field on
+      # the increment grid, so MGBF filters one field per group; the forward copies it back.
+      # Single-level variables use the bottom level of the group field.
+      -  saber block name: duplicate variables
+         variable groupings:
+{% for group in mgbf_variable_groupings %}
+         - group variable name: {{group.name}}
+           group components: {{group.components}}
+{% endfor %}
   weight:
     value: {{ensemble_weight | default(0.85)}}
