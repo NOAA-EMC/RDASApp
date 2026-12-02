@@ -19,21 +19,21 @@ CostJo   : Nonlinear Jo(aircft_winds_234) = 6.0108694276497570e+00, nobs = 46, J
 CostJo   : Nonlinear Jo(aircft_winds_235) = 0.0000000000000000e+00 --- No Observations
 CostJo   : Nonlinear Jo(proflr_winds_227) = 2.3007535509486888e+02, nobs = 1291, Jo/n = 1.7821483740888372e-01, err = 6.5347056015708374e+00
 CostJo   : Nonlinear Jo(rassda_airTemperature_126) = 4.0330839206279620e+01, nobs = 118, Jo/n = 3.4178677293457305e-01, err = 3.0717027842858875e+00
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 3.0923535460195126e+03, nobs = 1029, Jo/n = 3.0052026686292641e+00, err = 7.5279998779296875e-01
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 3.0923524991336253e+03, nobs = 1029, Jo/n = 3.0052016512474493e+00, err = 7.5279998779296875e-01
 CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 5.9965974730125531e+01, nobs = 376, Jo/n = 1.5948397534607853e-01, err = 3.4594920301083193e+09
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 3.6223773667061314e+03, nobs = 2398, Jo/n = 1.5105827217289955e+00, err = 1.1292500495910645e+00
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 3.6223754233372711e+03, nobs = 2398, Jo/n = 1.5105819113166268e+00, err = 1.1292500495910645e+00
 CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 4.6060755498456467e+02, nobs = 1041, Jo/n = 4.4246643130121488e-01, err = 1.7639298749346775e-03
 CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 1.0505275311055743e+02, nobs = 370, Jo/n = 2.8392635975826336e-01, err = 1.5057179021694643e-03
 CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 1.1266932494914663e+03, nobs = 2381, Jo/n = 4.7320170075240081e-01, err = 1.9400483151387840e-03
 CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 3.1654946708279540e+03, nobs = 1046, Jo/n = 3.0262855361643921e+00, err = 5.6702569263673524e+01
 CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 4.6153491731101649e+03, nobs = 2461, Jo/n = 1.8753958444169707e+00, err = 5.5263026088788664e+01
-CostJo   : Nonlinear Jo(adpsfc_winds_281) = 1.4463919467655378e+03, nobs = 2006, Jo/n = 7.2103287475849343e-01, err = 1.7468954029633517e+00
-CostJo   : Nonlinear Jo(adpsfc_winds_284) = 4.7103039766231552e+02, nobs = 724, Jo/n = 6.5059447190927555e-01, err = 1.8733839645999892e+00
-CostJo   : Nonlinear Jo(adpsfc_winds_287) = 2.9684503437885323e+03, nobs = 4620, Jo/n = 6.4252171943474723e-01, err = 1.6857283168857919e+00
+CostJo   : Nonlinear Jo(adpsfc_winds_281) = 1.4463919468095860e+03, nobs = 2006, Jo/n = 7.2103287478045164e-01, err = 1.7468954029633517e+00
+CostJo   : Nonlinear Jo(adpsfc_winds_284) = 4.7103039969944359e+02, nobs = 724, Jo/n = 6.5059447472298837e-01, err = 1.8733839645999892e+00
+CostJo   : Nonlinear Jo(adpsfc_winds_287) = 2.9684502181112694e+03, nobs = 4620, Jo/n = 6.4252169223187650e-01, err = 1.6857283168857919e+00
 CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 1.3507257500010273e+03, nobs = 13629, Jo/n = 9.9106739305967223e-02, err = 3.2357874837220330e+09
 CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 1.7096998667709481e+03, nobs = 6557, Jo/n = 2.6074422247536194e-01, err = 3.6766340583698999e-03
 CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 5.2877216839706921e+02, nobs = 451, Jo/n = 1.1724438323660071e+00, err = 5.5467476516416170e+01
-CostJo   : Nonlinear Jo(msonet_winds_288) = 2.0566909163795373e+02, nobs = 1174, Jo/n = 1.7518661979382771e-01, err = 3.0983538962899595e+00
+CostJo   : Nonlinear Jo(msonet_winds_288) = 2.0566917482024994e+02, nobs = 1174, Jo/n = 1.7518669064757234e-01, err = 3.0983538962899595e+00
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 2.0498080768911285e+02, nobs = 481, Jo/n = 4.2615552534119094e-01, err = 1.9874868427498958e+09
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_182) = 0.0000000000000000e+00 --- No Observations
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 1.9818025365697569e+01, nobs = 28, Jo/n = 7.0778662020348460e-01, err = 2.6726124191242437e+09
@@ -42,150 +42,150 @@ CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_182) = 0.0000000000000000e+0
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 4.2900996252506820e+00, nobs = 9, Jo/n = 4.7667773613896469e-01, err = 1.3586448377110143e-03
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 6.0042277144089021e+03, nobs = 993, Jo/n = 6.0465535895356517e+00, err = 4.0574922740624984e+01
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_182) = 0.0000000000000000e+00 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_winds_280) = 3.0417636727662352e+02, nobs = 1110, Jo/n = 2.7403276331227344e-01, err = 2.7066512035393147e+00
-CostJo   : Nonlinear Jo(sfcshp_winds_282) = 1.9868318829446526e+01, nobs = 20, Jo/n = 9.9341594147232626e-01, err = 1.0833263625844276e+00
+CostJo   : Nonlinear Jo(sfcshp_winds_280) = 3.0417602205522883e+02, nobs = 1110, Jo/n = 2.7403245230200796e-01, err = 2.7066512035393147e+00
+CostJo   : Nonlinear Jo(sfcshp_winds_282) = 1.9868514826924248e+01, nobs = 20, Jo/n = 9.9342574134621242e-01, err = 1.0833263625844276e+00
 CostJo   : Nonlinear Jo(sfcshp_winds_284) = 7.7259938565355924e+01, nobs = 64, Jo/n = 1.2071865400836863e+00, err = 1.6985508276166814e+00
-CostJo   : Nonlinear Jo(satwnd_winds_245_270) = 1.3694951220506514e+03, nobs = 3602, Jo/n = 3.8020408718785437e-01, err = 1.9879453453797735e+00
-CostJo   : Nonlinear Jo(satwnd_winds_246_270) = 5.9298976766588771e+02, nobs = 2228, Jo/n = 2.6615339661844151e-01, err = 3.4627007062041617e+00
+CostJo   : Nonlinear Jo(satwnd_winds_245_270) = 1.3450418695493545e+03, nobs = 3556, Jo/n = 3.7824574509261938e-01, err = 1.9877889288310377e+00
+CostJo   : Nonlinear Jo(satwnd_winds_246_270) = 5.2895423724359580e+02, nobs = 2092, Jo/n = 2.5284619371108785e-01, err = 3.4653118426763339e+00
 CostJo   : Nonlinear Jo(satwnd_winds_247_270) = 2.7484802403773999e-14, nobs = 1344, Jo/n = 2.0450001788522320e-17, err = 5.0000000000000000e+08
-CostJo   : Nonlinear Jo(satwnd_winds_245_272) = 1.3909974108456388e+03, nobs = 4764, Jo/n = 2.9198098464434064e-01, err = 1.9517737088707929e+00
-CostJo   : Nonlinear Jo(satwnd_winds_246_272) = 3.1985056300740354e+02, nobs = 1250, Jo/n = 2.5588045040592283e-01, err = 3.4533978470856628e+00
+CostJo   : Nonlinear Jo(satwnd_winds_245_272) = 1.3565801111773762e+03, nobs = 4710, Jo/n = 2.8802125502704379e-01, err = 1.9512138847419154e+00
+CostJo   : Nonlinear Jo(satwnd_winds_246_272) = 3.0798747213292688e+02, nobs = 1214, Jo/n = 2.5369643503535988e-01, err = 3.4532352465112752e+00
 CostJo   : Nonlinear Jo(satwnd_winds_247_272) = 1.7314938961787065e-14, nobs = 1178, Jo/n = 1.4698589950583246e-17, err = 5.0000000000000000e+08
-CostJo   : Nonlinear Jo(refl10cm) = 1.9415239009229263e+05, nobs = 665900, Jo/n = 2.9156388360458418e-01, err = 5.3805097512363398e+00
-CostJo   : Nonlinear Jo(abi_g16) = 1.2927697566198444e+03, nobs = 9822, Jo/n = 1.3161980824881331e-01, err = 1.7427639562874622e+00
-CostJo   : Nonlinear Jo(abi_g18) = 9.4183168943254668e+02, nobs = 9113, Jo/n = 1.0335034450044406e-01, err = 1.6995736244000064e+00
-CostJo   : Nonlinear Jo(amsua_n19) = 1.1921073842628262e+04, nobs = 9284, Jo/n = 1.2840450067458276e+00, err = 7.4122166050493954e+00
-CostJo   : Nonlinear Jo(amsua_metop-b) = 1.9333197357136531e+04, nobs = 11395, Jo/n = 1.6966386447684538e+00, err = 3.0166898038923806e-01
-CostJo   : Nonlinear Jo(amsua_metop-c) = 3.2970742549488932e+04, nobs = 38328, Jo/n = 8.6022601099689344e-01, err = 1.0108658598931253e+01
-CostJo   : Nonlinear Jo(atms_npp) = 2.3304320287779025e+04, nobs = 144518, Jo/n = 1.6125548573727166e-01, err = 5.6150653550667284e+00
-CostJo   : Nonlinear Jo(atms_n20) = 1.6178583617680749e+03, nobs = 10406, Jo/n = 1.5547360770402410e-01, err = 5.7864472520208352e+00
-CostJo   : Nonlinear Jo(atms_n21) = 3.5243324472283428e+04, nobs = 158816, Jo/n = 2.2191293366086179e-01, err = 5.7101156259501824e+00
+CostJo   : Nonlinear Jo(refl10cm) = 1.9415428328581486e+05, nobs = 665900, Jo/n = 2.9156672666438632e-01, err = 5.3805097361062986e+00
+CostJo   : Nonlinear Jo(abi_g16) = 1.2927697565499602e+03, nobs = 9822, Jo/n = 1.3161980824169825e-01, err = 1.7427639562874622e+00
+CostJo   : Nonlinear Jo(abi_g18) = 9.4183168934818241e+02, nobs = 9113, Jo/n = 1.0335034449118648e-01, err = 1.6995736244000064e+00
+CostJo   : Nonlinear Jo(amsua_n19) = 1.1921429459581805e+04, nobs = 9284, Jo/n = 1.2840833110277687e+00, err = 7.4094558851621182e+00
+CostJo   : Nonlinear Jo(amsua_metop-b) = 1.9333197252067417e+04, nobs = 11395, Jo/n = 1.6966386355478207e+00, err = 3.0166898038923806e-01
+CostJo   : Nonlinear Jo(amsua_metop-c) = 3.2971923818593132e+04, nobs = 38334, Jo/n = 8.6012218444704780e-01, err = 1.0109723673633352e+01
+CostJo   : Nonlinear Jo(atms_npp) = 2.3296209070138844e+04, nobs = 144463, Jo/n = 1.6126073160697788e-01, err = 5.6071158898815883e+00
+CostJo   : Nonlinear Jo(atms_n20) = 1.6179197256984044e+03, nobs = 10406, Jo/n = 1.5547950467983898e-01, err = 5.7860751904831034e+00
+CostJo   : Nonlinear Jo(atms_n21) = 3.5241979178367219e+04, nobs = 158797, Jo/n = 2.2193101367385543e-01, err = 5.7059192477712175e+00
 CostJo   : Nonlinear Jo(iasi_metop-b) = 0.0000000000000000e+00 --- No Observations
-CostJo   : Nonlinear Jo(iasi_metop-c) = 3.9063506298709064e+04, nobs = 120869, Jo/n = 3.2318879364195174e-01, err = 9.7399049394834103e-01
-CostFunction: Nonlinear J = 4.7554334258320776e+05
-DRPCGMinimizer: reduction in residual norm = 5.8699976958246317e-02
+CostJo   : Nonlinear Jo(iasi_metop-c) = 3.8989672465208481e+04, nobs = 120614, Jo/n = 3.2325992393261549e-01, err = 9.7346844625794005e-01
+CostFunction: Nonlinear J = 4.7532877122307918e+05
+DRPCGMinimizer: reduction in residual norm = 5.8731420628542079e-02
 CostFunction::addIncrement: Analysis: 
 ----------------------------------------------------------------------------------------------------
 State print | number of fields = 31 | cube sphere face size: C3950
-air_pressure_at_surface                      | Min:+5.2542189072616879e+04 Max:+1.0323190239786815e+05 RMS:+9.9412950426675539e+04
-air_pressure_thickness                       | Min:+1.1172685488477531e+02 Max:+3.3590383431447067e+03 RMS:+1.8381675806777935e+03
-air_temperature                              | Min:+1.6473064742064989e+02 Max:+3.1701556897588546e+02 RMS:+2.5574731389212940e+02
-air_temperature_at_2m                        | Min:+2.5149225220800284e+02 Max:+3.1626382947393233e+02 RMS:+2.8700662671554289e+02
+air_pressure_at_surface                      | Min:+5.2542185836201294e+04 Max:+1.0323190167049761e+05 RMS:+9.9412948275222618e+04
+air_pressure_thickness                       | Min:+1.1172684800287510e+02 Max:+3.3590383147279363e+03 RMS:+1.8381675367452451e+03
+air_temperature                              | Min:+1.6473065120125770e+02 Max:+3.1701571110388272e+02 RMS:+2.5574746074395790e+02
+air_temperature_at_2m                        | Min:+2.5149236296189389e+02 Max:+3.1626397160192960e+02 RMS:+2.8700676238718961e+02
 cloud_droplet_number_concentration           | Min:+0.0000000000000000e+00 Max:+1.9902287360000000e+09 RMS:+4.4757042524116620e+07
 cloud_ice_number_concentration               | Min:+0.0000000000000000e+00 Max:+3.2640734000000000e+07 RMS:+1.4277455666642883e+05
-cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+5.7695960913683123e-03 RMS:+4.1151812436264010e-06
-cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+6.7349349256556317e-03 RMS:+4.8031882615987649e-05
-eastward_wind                                | Min:-6.8713673237117462e+01 Max:+7.5807468018162297e+01 RMS:+1.1931946495896263e+01
-eastward_wind_at_surface                     | Min:-3.0886736162410052e+01 Max:+2.6644236788993190e+01 RMS:+4.8352880624058505e+00
-equivalent_reflectivity_factor               | Min:-6.1325901606395071e+01 Max:+8.5155843004046403e+01 RMS:+3.2822541159504288e+00
+cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+5.7695960863810309e-03 RMS:+4.1151034548219538e-06
+cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+6.7348311980761043e-03 RMS:+4.8032821352778790e-05
+eastward_wind                                | Min:-6.8713650844543082e+01 Max:+7.5807917761504655e+01 RMS:+1.1931873856337099e+01
+eastward_wind_at_surface                     | Min:-3.0887052037651596e+01 Max:+2.6644572842965331e+01 RMS:+4.8352852914155147e+00
+equivalent_reflectivity_factor               | Min:-6.1327526927265275e+01 Max:+8.5158110445853907e+01 RMS:+3.2822975124745186e+00
 geopotential_at_surface                      | Min:-1.7408297364935633e-14 Max:+4.9638152343750000e+04 RMS:+5.2828539295268865e+03
-graupel                                      | Min:+0.0000000000000000e+00 Max:+2.1974859632737615e-02 RMS:+3.1139474117707870e-05
-northward_wind                               | Min:-6.9058767767815723e+01 Max:+5.9790729657459714e+01 RMS:+6.7648294147120716e+00
-northward_wind_at_surface                    | Min:-2.0404575177127210e+01 Max:+1.7799981987046017e+01 RMS:+3.8953969728530269e+00
-ozone_mass_mixing_ratio                      | Min:+0.0000000000000000e+00 Max:+1.6413063349318691e-05 RMS:+4.2317417364966445e-06
+graupel                                      | Min:+0.0000000000000000e+00 Max:+2.1974859843470390e-02 RMS:+3.1139410752298305e-05
+northward_wind                               | Min:-6.9059081011669321e+01 Max:+5.9796583593664508e+01 RMS:+6.7651632658122107e+00
+northward_wind_at_surface                    | Min:-2.0404590672159543e+01 Max:+1.7799091604741090e+01 RMS:+3.8953915846394902e+00
+ozone_mass_mixing_ratio                      | Min:+0.0000000000000000e+00 Max:+1.6413063349318691e-05 RMS:+4.2317422052783386e-06
 rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+9.3413762500000000e+05 RMS:+5.4959789124151109e+02
-rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.2931388480446362e-02 RMS:+3.4280006870818209e-05
+rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.2931471490035823e-02 RMS:+3.4279919637631389e-05
 ratio_of_wind_at_surface_adjacent_layer_to_w | Min:+1.0009140968322754e+00 Max:+1.1139839887619019e+00 RMS:+1.0174489281427452e+00
 sheleg                                       | Min:+0.0000000000000000e+00 Max:+7.0814703369140625e+02 RMS:+2.2031516831633436e+01
 skin_temperature_at_surface                  | Min:+2.3840284729003906e+02 Max:+3.1544363403320312e+02 RMS:+2.8741722380484441e+02
 slmsk                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+00 RMS:+8.0798418518359505e-01
 smois                                        | Min:+2.0000000949949026e-03 Max:+1.0000000000000000e+00 RMS:+8.5431368482909886e-01
-snow_water                                   | Min:+0.0000000000000000e+00 Max:+8.9699373275735853e-03 RMS:+7.0726808644322781e-05
+snow_water                                   | Min:+0.0000000000000000e+00 Max:+8.9699794540588108e-03 RMS:+7.0725027897330331e-05
 stype                                        | Min:+0.0000000000000000e+00 Max:+1.6000000000000000e+01 RMS:+4.1249108416397071e+00
 tslb                                         | Min:+9.3837173461914062e+01 Max:+3.6366830444335938e+02 RMS:+2.8515249429973397e+02
 upward_air_velocity                          | Min:-1.7817825317382812e+01 Max:+6.1858951568603516e+01 RMS:+1.3187973675294329e-01
 vfrac                                        | Min:+0.0000000000000000e+00 Max:+1.0000000000000000e+00 RMS:+1.9895199764559454e-01
 vtype                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+01 RMS:+5.8243076970592345e+00
-water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.8078158268641584e-02 RMS:+5.2984248386748157e-03
-water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.9479148680280797e-02 RMS:+1.0443876967156131e-02
+water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.8078217225189762e-02 RMS:+5.2984793411671874e-03
+water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.9479207636828975e-02 RMS:+1.0443934062744718e-02
 ----------------------------------------------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -0.5930730104446411,  Max= 0.4321462557771835,  Norm= 0.9742991106829881
-   lapseRate_order_2:  Min= -0.3981029987335205,  Max= 0.6178179979324341,  Norm= 1.023241532272463
-           lapseRate:  Min= 0.08631349143952532,  Max= 0.8076580166816711,  Norm= 0.9439043039101218
-  emissivityJacobian:  Min= -0.01915651673303544,  Max= 1.556955499994748,  Norm= 1.55806229286092
-sensorScanAngle_order_4:  Min= -3.133533000946045,  Max= 0.02216128553343076,  Norm= 4.71939152408804
-sensorScanAngle_order_3:  Min= -0.3406580090522766,  Max= 8.756513595581055,  Norm= 12.69172530833519
-sensorScanAngle_order_2:  Min= -9.161121368408203,  Max= 2.089296102523804,  Norm= 12.84248968143059
-     sensorScanAngle:  Min= -1.678300023078918,  Max= 4.278260231018066,  Norm= 6.689889558265336
+            constant:  Min= -0.5930730104446411,  Max= 0.4321462048842465,  Norm= 0.9742991589267983
+   lapseRate_order_2:  Min= -0.3981029987335205,  Max= 0.6178179979324341,  Norm= 1.023241524272775
+           lapseRate:  Min= 0.08631342474115383,  Max= 0.8076580166816711,  Norm= 0.9439043123824621
+  emissivityJacobian:  Min= -0.01915660897534646,  Max= 1.556955482503151,  Norm= 1.558062261381511
+sensorScanAngle_order_4:  Min= -3.133533000946045,  Max= 0.02216055192256661,  Norm= 4.719391640135831
+sensorScanAngle_order_3:  Min= -0.3406580090522766,  Max= 8.756513595581055,  Norm= 12.69172526456805
+sensorScanAngle_order_2:  Min= -9.161121368408203,  Max= 2.089296102523804,  Norm= 12.84248963884571
+     sensorScanAngle:  Min= -1.678300023078918,  Max= 4.278260231018066,  Norm= 6.689889595003304
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -0.1678776026010438,  Max= 0.3883680105209351,  Norm= 0.5848298776679322
-   lapseRate_order_2:  Min= -0.4668599963188171,  Max= 0.3315469920635223,  Norm= 0.7340905919055408
-           lapseRate:  Min= -0.06235500052571297,  Max= 0.2223359942436218,  Norm= 0.4503646851893832
-  emissivityJacobian:  Min= -0.06840323241388606,  Max= 2.032830084081112,  Norm= 2.034749531144969
-sensorScanAngle_order_4:  Min= -0.372518002986908,  Max= 0.6741399765014648,  Norm= 1.196715111161288
-sensorScanAngle_order_3:  Min= -0.6276729702949524,  Max= 0.4025000035762787,  Norm= 1.241805454263553
-sensorScanAngle_order_2:  Min= -1.072016954421997,  Max= 0.7148740291595459,  Norm= 1.917944157263809
-     sensorScanAngle:  Min= -0.1458379317192225,  Max= 1.14900803565979,  Norm= 2.045816777683453
+            constant:  Min= -0.1678764507825457,  Max= 0.3883680105209351,  Norm= 0.5848295710017841
+   lapseRate_order_2:  Min= -0.4668599963188171,  Max= 0.3315469920635223,  Norm= 0.734090647415601
+           lapseRate:  Min= -0.06235500052571297,  Max= 0.2223359942436218,  Norm= 0.4503648963809774
+  emissivityJacobian:  Min= -0.068403626693903,  Max= 2.032830105745311,  Norm= 2.034749570691228
+sensorScanAngle_order_4:  Min= -0.372518002986908,  Max= 0.6741399765014648,  Norm= 1.196715503675046
+sensorScanAngle_order_3:  Min= -0.6276729702949524,  Max= 0.4025000035762787,  Norm= 1.241805116645449
+sensorScanAngle_order_2:  Min= -1.072016954421997,  Max= 0.7148740291595459,  Norm= 1.91794365133679
+     sensorScanAngle:  Min= -0.1458382641814633,  Max= 1.14900803565979,  Norm= 2.045817032599694
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.286906957626343,  Max= 4.983507274337604,  Norm= 5.690990944864775
-   lapseRate_order_2:  Min= -4.33301221334106,  Max= 5.64174068247612,  Norm= 7.769238667733427
-           lapseRate:  Min= -2.280158125313896,  Max= 1.491218292189636,  Norm= 3.740988299063625
-  emissivityJacobian:  Min= -5.636494159698486,  Max= 53.24392700195312,  Norm= 61.47870192241054
-sensorScanAngle_order_4:  Min= -7.971404209759394,  Max= 4.052172522936891,  Norm= 15.79929625656541
-sensorScanAngle_order_3:  Min= -1.371242931573513,  Max= 2.936969216797462,  Norm= 3.895905392597803
-sensorScanAngle_order_2:  Min= -2.339677758236053,  Max= 12.33436575567665,  Norm= 14.88909618491896
-     sensorScanAngle:  Min= -0.8574727375731499,  Max= 0.05104789680519742,  Norm= 1.464113646457647
+            constant:  Min= -1.286906957626343,  Max= 4.983505520527729,  Norm= 5.690988556154642
+   lapseRate_order_2:  Min= -4.33301107209051,  Max= 5.641973313079037,  Norm=   7.76941109562
+           lapseRate:  Min= -2.280128725591931,  Max= 1.491207971831277,  Norm= 3.740962181792702
+  emissivityJacobian:  Min= -5.636494159698486,  Max= 53.24392700195312,  Norm= 61.47872981571749
+sensorScanAngle_order_4:  Min= -7.97140784802154,  Max= 4.052217734980625,  Norm= 15.79930345518985
+sensorScanAngle_order_3:  Min= -1.371250749015765,  Max= 2.936979933409475,  Norm= 3.895920676111292
+sensorScanAngle_order_2:  Min= -2.339648321311287,  Max= 12.33435642147532,  Norm= 14.88909941337348
+     sensorScanAngle:  Min= -0.8574790446999092,  Max= 0.05104743985492095,  Norm= 1.464118273584596
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.017029047012329,  Max= 5.473200798034668,  Norm= 6.040661402975739
-   lapseRate_order_2:  Min= -0.04256099835038185,  Max= 0.01482999976724386,  Norm= 0.06746209217222254
-           lapseRate:  Min= -0.08029326697118221,  Max= 0.1905740052461624,  Norm= 0.2322959972667886
-  emissivityJacobian:  Min= -0.210863867814838,  Max= 65.80697631835938,  Norm= 72.1787439844435
-sensorScanAngle_order_4:  Min= -4.111810207366943,  Max= 3.194360017776489,  Norm= 7.972177863771128
-sensorScanAngle_order_3:  Min= -4.448944091796875,  Max= 2.176019906997681,  Norm= 5.806716816517178
-sensorScanAngle_order_2:  Min= -3.629050016403198,  Max= 4.395469188690186,  Norm= 6.84791256598917
-     sensorScanAngle:  Min= -0.8942109942436218,  Max= 0.5390170216560364,  Norm= 1.467286265030608
+            constant:  Min= -1.017029047012329,  Max= 5.473200798034668,  Norm= 6.04066108916306
+   lapseRate_order_2:  Min= -0.04256099835038185,  Max= 0.01482999976724386,  Norm= 0.06746135109016368
+           lapseRate:  Min= -0.08029168923555167,  Max= 0.1905740052461624,  Norm= 0.2322955161709016
+  emissivityJacobian:  Min= -0.2109252887157458,  Max= 65.80697631835938,  Norm= 72.17917893005692
+sensorScanAngle_order_4:  Min= -4.111810207366943,  Max= 3.194360017776489,  Norm= 7.972174904035645
+sensorScanAngle_order_3:  Min= -4.448944091796875,  Max= 2.176019906997681,  Norm= 5.806716816942732
+sensorScanAngle_order_2:  Min= -3.629050016403198,  Max= 4.395469188690186,  Norm= 6.847911863689292
+     sensorScanAngle:  Min= -0.8942109942436218,  Max= 0.5390170216560364,  Norm= 1.467286159749666
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.343457013112093,  Max= 5.725358837245875,  Norm= 6.633819247191566
-   lapseRate_order_2:  Min= -4.592262639317132,  Max= 2.55753825594554,  Norm= 5.665636915201202
-           lapseRate:  Min= -1.218976398420411,  Max= 1.650887829696978,  Norm= 2.550751541218236
-  emissivityJacobian:  Min= -9.592052459716797,  Max= 62.53194427490234,  Norm= 70.27538559128917
-sensorScanAngle_order_4:  Min= -4.003169191065499,  Max= 9.248863234462894,  Norm= 14.39251346899101
-sensorScanAngle_order_3:  Min= -1.806903307966158,  Max= 1.482817051355213,  Norm= 4.112274044367642
-sensorScanAngle_order_2:  Min= -1.210788383746,  Max= 12.6113613314953,  Norm= 14.59604919059104
-     sensorScanAngle:  Min= -0.2204569965132151,  Max= 0.5214654662411055,  Norm= 0.8524026679256042
+            constant:  Min= -1.343544486179662,  Max= 5.725358837245188,  Norm= 6.63382775185605
+   lapseRate_order_2:  Min= -4.592312047763039,  Max= 2.558131033637202,  Norm= 5.66594497531516
+           lapseRate:  Min= -1.218820047562153,  Max= 1.65086443700457,  Norm= 2.550608716010389
+  emissivityJacobian:  Min= -9.592052459716797,  Max= 62.53194427490234,  Norm= 70.27559808540131
+sensorScanAngle_order_4:  Min= -4.003085542405034,  Max= 9.24885798578636,  Norm= 14.39229952822819
+sensorScanAngle_order_3:  Min= -1.80685721737723,  Max= 1.482839948750549,  Norm= 4.112155877668944
+sensorScanAngle_order_2:  Min= -1.210868801012454,  Max= 12.61099714130462,  Norm= 14.59574132428399
+     sensorScanAngle:  Min= -0.2204569965132281,  Max= 0.5215166363266865,  Norm= 0.8524442130209136
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -3.159766195962399,  Max= 5.932653903961182,  Norm= 8.106801544304409
-   lapseRate_order_2:  Min= -8.170181138599052,  Max= 0.2597093967797057,  Norm= 9.856886019723328
-           lapseRate:  Min= -1.450857650152521,  Max= 1.436615674782113,  Norm= 2.600570199942644
-  emissivityJacobian:  Min= -11.56526933934808,  Max= 28.42764663696289,  Norm= 33.31680690492087
-sensorScanAngle_order_4:  Min= -11.41372966766357,  Max= 2.864693816027524,  Norm= 14.34360574370562
-sensorScanAngle_order_3:  Min= -2.349874284827499,  Max= 5.157439231872559,  Norm= 6.450213192762091
-sensorScanAngle_order_2:  Min= -1.983869858138588,  Max= 12.12343008803199,  Norm= 19.58384354418992
-     sensorScanAngle:  Min= -0.6364780068397522,  Max= 0.1645223165479591,  Norm= 0.7852160878302469
+            constant:  Min= -3.159496268098971,  Max= 5.932653903961182,  Norm= 8.106121608455501
+   lapseRate_order_2:  Min= -8.168108369194126,  Max= 0.2603949152818539,  Norm= 9.853906748528289
+           lapseRate:  Min= -1.449354922877574,  Max= 1.436655745807798,  Norm= 2.599702346932161
+  emissivityJacobian:  Min= -11.56523478693475,  Max= 28.42764663696289,  Norm= 33.31680627315161
+sensorScanAngle_order_4:  Min= -11.41372966766357,  Max= 2.865474808184857,  Norm= 14.34246181739546
+sensorScanAngle_order_3:  Min= -2.349865403535258,  Max= 5.157439231872559,  Norm= 6.450208157379478
+sensorScanAngle_order_2:  Min= -1.983847880406735,  Max= 12.12469691173117,  Norm= 19.58555759630129
+     sensorScanAngle:  Min= -0.6364780068397522,  Max= 0.1643988117089194,  Norm= 0.7855385748755475
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -3.174290332462516,  Max= 6.005035877227783,  Norm= 8.408829929748531
-   lapseRate_order_2:  Min= -15.11550898915632,  Max= 0.3792220056056976,  Norm= 15.88223570887845
-           lapseRate:  Min= -1.382253361181794,  Max= 2.457606212540012,  Norm= 4.311616105446637
-  emissivityJacobian:  Min= -12.88235664367676,  Max= 25.01142501831055,  Norm= 32.40193276931998
-sensorScanAngle_order_4:  Min= -9.488522529602051,  Max= 7.592115423973459,  Norm= 15.39615268904113
-sensorScanAngle_order_3:  Min= -3.079794644634373,  Max= -0.05218321046041013,  Norm= 4.677533270194492
-sensorScanAngle_order_2:  Min= -0.7249007388744757,  Max= 10.94857070857209,  Norm= 17.03912196714169
-     sensorScanAngle:  Min= -0.4215725056704044,  Max= 0.676842987537384,  Norm= 1.0978412563919
+            constant:  Min= -3.174294049518811,  Max= 6.005035877227783,  Norm= 8.408807321066828
+   lapseRate_order_2:  Min= -15.11548505371399,  Max= 0.3792220056056976,  Norm= 15.8822000628481
+           lapseRate:  Min= -1.382250987783722,  Max= 2.457692883055853,  Norm= 4.311701967795861
+  emissivityJacobian:  Min= -12.88235664367676,  Max= 25.01142501831055,  Norm= 32.40193285269308
+sensorScanAngle_order_4:  Min= -9.488522529602051,  Max= 7.592059743330377,  Norm= 15.39604467050182
+sensorScanAngle_order_3:  Min= -3.079831713826486,  Max= -0.05215904211164672,  Norm= 4.677431576660789
+sensorScanAngle_order_2:  Min= -0.724885972162752,  Max= 10.94854798296123,  Norm= 17.03925323175918
+     sensorScanAngle:  Min= -0.4215715002888832,  Max= 0.676842987537384,  Norm= 1.097876363641772
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -0.9518940803953946,  Max= 4.791766166687012,  Norm= 5.427357263173342
-   lapseRate_order_2:  Min= -1.546640716665781,  Max= 8.45546512595398,  Norm= 12.29098121116564
-           lapseRate:  Min= -1.410550084918504,  Max= 2.763239165528971,  Norm= 4.434897199575586
-  emissivityJacobian:  Min= -20.64951961823815,  Max= 21.73007129455403,  Norm= 33.65945104674555
-sensorScanAngle_order_4:  Min= -41.96399882333185,  Max= 25.05079161253402,  Norm= 67.10415623342465
-sensorScanAngle_order_3:  Min= -4.319447994232178,  Max= 0.5063296839270672,  Norm= 6.507425841946526
-sensorScanAngle_order_2:  Min= -23.27848909111431,  Max= 4.161727773670057,  Norm= 33.39546058868164
-     sensorScanAngle:  Min= -0.1873161912070632,  Max= 1.168900043404026,  Norm= 1.911341985545225
+            constant:  Min= -0.9511686310673072,  Max= 4.791766166687012,  Norm= 5.427195648899953
+   lapseRate_order_2:  Min= -1.54512434481218,  Max= 8.456109974645152,  Norm= 12.29174055622687
+           lapseRate:  Min= -1.410465074202662,  Max= 2.763865798614931,  Norm= 4.435965039339866
+  emissivityJacobian:  Min= -20.64953598470337,  Max= 21.73006287561519,  Norm= 33.65944841469407
+sensorScanAngle_order_4:  Min= -41.96443416751517,  Max= 25.05441323039226,  Norm= 67.10645491086026
+sensorScanAngle_order_3:  Min= -4.319447994232178,  Max= 0.5061198376793316,  Norm= 6.50627842320843
+sensorScanAngle_order_2:  Min= -23.27791824851264,  Max= 4.164020084644872,  Norm= 33.3960782388839
+     sensorScanAngle:  Min= -0.1872126866817568,  Max= 1.169596786169806,  Norm= 1.911879321740072
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
@@ -200,203 +200,203 @@ sensorScanAngle_order_2:  Min= -1.937749981880188,  Max= 2.57807993888855,  Norm
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.246654033660889,  Max= 5.636725902557373,  Norm= 13.55241009743193
-   lapseRate_order_2:  Min= -10.45708274841309,  Max= 0.457275003194809,  Norm= 29.66146694840128
-           lapseRate:  Min= -2.115154027938843,  Max= 2.220607995986938,  Norm= 8.023167805707436
-  emissivityJacobian:  Min= -36.49983596801758,  Max= 86.06784820556641,  Norm= 103.8124881915663
-sensorScanAngle_order_4:  Min= -2.013627052307129,  Max= 4.499519824981689,  Norm= 18.89428228518215
-sensorScanAngle_order_3:  Min= -1.634034991264343,  Max= 1.61526894569397,  Norm= 14.00664529922362
-sensorScanAngle_order_2:  Min= -6.114565849304199,  Max= 3.781960010528564,  Norm= 11.22106424089731
-     sensorScanAngle:  Min= -0.2015859931707382,  Max= 0.9586150050163269,  Norm= 6.55535327134439
+            constant:  Min= -1.246654033660889,  Max= 5.636725902557373,  Norm= 13.55238960203507
+   lapseRate_order_2:  Min= -10.45708274841309,  Max= 0.457275003194809,  Norm= 29.66146604446257
+           lapseRate:  Min= -2.115154027938843,  Max= 2.220607995986938,  Norm= 8.023131726891407
+  emissivityJacobian:  Min= -36.49983596801758,  Max= 86.06784820556641,  Norm= 103.8122309011952
+sensorScanAngle_order_4:  Min= -2.013627052307129,  Max= 4.499519824981689,  Norm= 18.89422585657285
+sensorScanAngle_order_3:  Min= -1.634034991264343,  Max= 1.61526894569397,  Norm= 14.00649018498329
+sensorScanAngle_order_2:  Min= -6.114565849304199,  Max= 3.781960010528564,  Norm= 11.22103100508564
+     sensorScanAngle:  Min= -0.2015859931707382,  Max= 0.9586150050163269,  Norm= 6.555420512010895
 ---------------------------------------------------------------
-CostJo   : Nonlinear Jo(adpupa_airTemperature_120) = 901.6106302049402, nobs = 33220, Jo/n = 0.02714059693572969, err = 3.000861668015565
+CostJo   : Nonlinear Jo(adpupa_airTemperature_120) = 901.6009908106074, nobs = 33220, Jo/n = 0.02714030676732714, err = 3.000861668015565
 CostJo   : Nonlinear Jo(adpupa_airTemperature_132) = 0 --- No Observations
-CostJo   : Nonlinear Jo(adpupa_specificHumidity_120) = 596.7511746049011, nobs = 32343, Jo/n = 0.01845070570463164, err = 0.00148883509806381
+CostJo   : Nonlinear Jo(adpupa_specificHumidity_120) = 596.8133645282533, nobs = 32343, Jo/n = 0.01845262852945779, err = 0.00148883509806381
 CostJo   : Nonlinear Jo(adpupa_specificHumidity_132) = 0 --- No Observations
-CostJo   : Nonlinear Jo(adpupa_stationPressure_120) = 49.82830122424733, nobs = 221, Jo/n = 0.2254674263540603, err = 70.91844725909985
-CostJo   : Nonlinear Jo(adpupa_winds_220) = 3551.3468730004, nobs = 74950, Jo/n = 0.04738288022682321, err = 6.732773240441818
+CostJo   : Nonlinear Jo(adpupa_stationPressure_120) = 49.80069882471413, nobs = 221, Jo/n = 0.225342528618616, err = 70.91844725909985
+CostJo   : Nonlinear Jo(adpupa_winds_220) = 3551.419202111402, nobs = 74950, Jo/n = 0.04738384525832424, err = 6.732773240441818
 CostJo   : Nonlinear Jo(adpupa_winds_232) = 0 --- No Observations
-CostJo   : Nonlinear Jo(aircar_airTemperature_133) = 3633.6821179985, nobs = 30011, Jo/n = 0.121078341874596, err = 0.8924407610855859
-CostJo   : Nonlinear Jo(aircar_specificHumidity_133) = 410.8151024412534, nobs = 3862, Jo/n = 0.1063736671261661, err = 0.001828008583281195
-CostJo   : Nonlinear Jo(aircar_winds_233) = 6929.131461607774, nobs = 63848, Jo/n = 0.1085254269766911, err = 2.378950932500514
-CostJo   : Nonlinear Jo(aircft_airTemperature_130) = 10.22368732163422, nobs = 116, Jo/n = 0.08813523553132949, err = 1.241755000951812
-CostJo   : Nonlinear Jo(aircft_airTemperature_131) = 31.19199916705272, nobs = 208, Jo/n = 0.1499615344569842, err = 0.8634425758584514
-CostJo   : Nonlinear Jo(aircft_airTemperature_134) = 4.145547850670785, nobs = 34, Jo/n = 0.1219278779609054, err = 1.431627513015406
+CostJo   : Nonlinear Jo(aircar_airTemperature_133) = 3633.02961714666, nobs = 30011, Jo/n = 0.1210565998182886, err = 0.8924407610855859
+CostJo   : Nonlinear Jo(aircar_specificHumidity_133) = 410.8939419451207, nobs = 3862, Jo/n = 0.1063940812908132, err = 0.001828008583281195
+CostJo   : Nonlinear Jo(aircar_winds_233) = 6928.239514989289, nobs = 63848, Jo/n = 0.1085114571323971, err = 2.378950932500514
+CostJo   : Nonlinear Jo(aircft_airTemperature_130) = 10.22308149998786, nobs = 116, Jo/n = 0.08813001293092985, err = 1.241755000951812
+CostJo   : Nonlinear Jo(aircft_airTemperature_131) = 31.19286052450724, nobs = 208, Jo/n = 0.1499656755985925, err = 0.8634425758584514
+CostJo   : Nonlinear Jo(aircft_airTemperature_134) = 4.145341368367114, nobs = 34, Jo/n = 0.1219218049519739, err = 1.431627513015406
 CostJo   : Nonlinear Jo(aircft_airTemperature_135) = 0 --- No Observations
-CostJo   : Nonlinear Jo(aircft_specificHumidity_134) = 5.409906676673383, nobs = 24, Jo/n = 0.2254127781947243, err = 0.0007734797294500456
-CostJo   : Nonlinear Jo(aircft_winds_230) = 4.259016353830647, nobs = 48, Jo/n = 0.08872950737147182, err = 3.295099973678589
-CostJo   : Nonlinear Jo(aircft_winds_231) = 13.70777829247078, nobs = 414, Jo/n = 0.0331105755856782, err = 5.656700134277344
-CostJo   : Nonlinear Jo(aircft_winds_234) = 0.9569336320227481, nobs = 46, Jo/n = 0.02080290504397278, err = 5.225674215393889
+CostJo   : Nonlinear Jo(aircft_specificHumidity_134) = 5.410147756838033, nobs = 24, Jo/n = 0.2254228232015847, err = 0.0007734797294500456
+CostJo   : Nonlinear Jo(aircft_winds_230) = 4.261055167778766, nobs = 48, Jo/n = 0.08877198266205762, err = 3.295099973678589
+CostJo   : Nonlinear Jo(aircft_winds_231) = 13.70740122067052, nobs = 414, Jo/n = 0.03310966478422832, err = 5.656700134277344
+CostJo   : Nonlinear Jo(aircft_winds_234) = 0.9569815464316893, nobs = 46, Jo/n = 0.02080394666155846, err = 5.225674215393889
 CostJo   : Nonlinear Jo(aircft_winds_235) = 0 --- No Observations
-CostJo   : Nonlinear Jo(proflr_winds_227) = 17.81301910429863, nobs = 1291, Jo/n = 0.01379784593671467, err = 6.534705601570837
-CostJo   : Nonlinear Jo(rassda_airTemperature_126) = 11.58958370363747, nobs = 118, Jo/n = 0.09821681104777517, err = 3.071702784285887
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 254.6972285515792, nobs = 1029, Jo/n = 0.247519172547696, err = 0.7527999877929688
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 12.32221269783507, nobs = 376, Jo/n = 0.03277184228147625, err = 3459492030.108319
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 468.1967466297635, nobs = 2398, Jo/n = 0.195244681663788, err = 1.129250049591064
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 115.440132494926, nobs = 1041, Jo/n = 0.110893499034511, err = 0.001763929874934677
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 12.00148832869671, nobs = 370, Jo/n = 0.03243645494242355, err = 0.001505717902169464
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 289.4732645040029, nobs = 2381, Jo/n = 0.1215763395648899, err = 0.001940048315138784
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 213.2038706337996, nobs = 1046, Jo/n = 0.2038277921929251, err = 56.70256926367352
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 242.9055765531235, nobs = 2461, Jo/n = 0.09870198153316681, err = 55.26302608878866
-CostJo   : Nonlinear Jo(adpsfc_winds_281) = 219.3359925603122, nobs = 2006, Jo/n = 0.1093399763511028, err = 1.746895402963352
-CostJo   : Nonlinear Jo(adpsfc_winds_284) = 27.2845334678957, nobs = 724, Jo/n = 0.03768581970703826, err = 1.873383964599989
-CostJo   : Nonlinear Jo(adpsfc_winds_287) = 611.4895133293494, nobs = 4620, Jo/n = 0.1323570375171752, err = 1.685728316885792
-CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 444.6635681458861, nobs = 13629, Jo/n = 0.03262627985515344, err = 3235787483.722033
-CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 664.4326532799673, nobs = 6557, Jo/n = 0.1013318062040517, err = 0.0036766340583699
-CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 57.55683660706644, nobs = 451, Jo/n = 0.1276204802817438, err = 55.46747651641617
-CostJo   : Nonlinear Jo(msonet_winds_288) = 94.36690525458366, nobs = 1174, Jo/n = 0.08038066887102525, err = 3.098353896289959
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 127.9166934488372, nobs = 481, Jo/n = 0.2659390716192042, err = 1987486842.749896
+CostJo   : Nonlinear Jo(proflr_winds_227) = 17.8129717652744, nobs = 1291, Jo/n = 0.01379780926822184, err = 6.534705601570837
+CostJo   : Nonlinear Jo(rassda_airTemperature_126) = 11.58898985057123, nobs = 118, Jo/n = 0.09821177839467145, err = 3.071702784285887
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 254.6752779698251, nobs = 1029, Jo/n = 0.2474978405926386, err = 0.7527999877929688
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 12.3211801115045, nobs = 376, Jo/n = 0.03276909604123538, err = 3459492030.108319
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 468.1703411634118, nobs = 2398, Jo/n = 0.1952336702099298, err = 1.129250049591064
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 115.4416973901171, nobs = 1041, Jo/n = 0.1108950022959819, err = 0.001763929874934677
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 12.00106290224731, nobs = 370, Jo/n = 0.03243530514120894, err = 0.001505717902169464
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 289.4682555671357, nobs = 2381, Jo/n = 0.1215742358534799, err = 0.001940048315138784
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 213.2404359526828, nobs = 1046, Jo/n = 0.2038627494767522, err = 56.70256926367352
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 242.9038768115066, nobs = 2461, Jo/n = 0.09870129086205065, err = 55.26302608878866
+CostJo   : Nonlinear Jo(adpsfc_winds_281) = 219.3305314190228, nobs = 2006, Jo/n = 0.1093372539476684, err = 1.746895402963352
+CostJo   : Nonlinear Jo(adpsfc_winds_284) = 27.28390100521939, nobs = 724, Jo/n = 0.0376849461398058, err = 1.873383964599989
+CostJo   : Nonlinear Jo(adpsfc_winds_287) = 611.4695939570098, nobs = 4620, Jo/n = 0.1323527259647207, err = 1.685728316885792
+CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 444.653465725436, nobs = 13629, Jo/n = 0.03262553861071509, err = 3235787483.722033
+CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 664.4249779160953, nobs = 6557, Jo/n = 0.101330635643754, err = 0.0036766340583699
+CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 57.53598374853033, nobs = 451, Jo/n = 0.1275742433448566, err = 55.46747651641617
+CostJo   : Nonlinear Jo(msonet_winds_288) = 94.36532605116241, nobs = 1174, Jo/n = 0.080379323723307, err = 3.098353896289959
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 127.9096726070432, nobs = 481, Jo/n = 0.2659244752745181, err = 1987486842.749896
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 9.142654146765256, nobs = 28, Jo/n = 0.3265233623844734, err = 2672612419.124244
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 127.820714816991, nobs = 389, Jo/n = 0.3285879558277404, err = 0.001294625404323873
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 9.141297390590303, nobs = 28, Jo/n = 0.3264749068067965, err = 2672612419.124244
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 127.8160978324729, nobs = 389, Jo/n = 0.3285760869729381, err = 0.001294625404323873
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 2.800618221725206, nobs = 9, Jo/n = 0.3111798024139117, err = 0.001358644837711014
-CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 254.5090941926422, nobs = 993, Jo/n = 0.2563032167096095, err = 40.57492274062498
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 2.800358188980153, nobs = 9, Jo/n = 0.3111509098866836, err = 0.001358644837711014
+CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 254.5687146161119, nobs = 993, Jo/n = 0.2563632574180382, err = 40.57492274062498
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_winds_280) = 110.0378999479298, nobs = 1110, Jo/n = 0.0991332431963332, err = 2.706651203539315
-CostJo   : Nonlinear Jo(sfcshp_winds_282) = 1.465992870299404, nobs = 20, Jo/n = 0.07329964351497018, err = 1.083326362584428
-CostJo   : Nonlinear Jo(sfcshp_winds_284) = 11.13256953519841, nobs = 64, Jo/n = 0.1739463989874752, err = 1.698550827616681
-CostJo   : Nonlinear Jo(satwnd_winds_245_270) = 102.8575115393949, nobs = 3602, Jo/n = 0.0285556667238742, err = 1.987945345379774
-CostJo   : Nonlinear Jo(satwnd_winds_246_270) = 144.3507318814577, nobs = 2228, Jo/n = 0.06478937696654295, err = 3.462700706204162
-CostJo   : Nonlinear Jo(satwnd_winds_247_270) = 2.68158183080571e-14, nobs = 1340, Jo/n = 2.00118047075053e-17, err = 500000000
-CostJo   : Nonlinear Jo(satwnd_winds_245_272) = 96.92073178078667, nobs = 4764, Jo/n = 0.02034440213702491, err = 1.951773708870793
-CostJo   : Nonlinear Jo(satwnd_winds_246_272) = 53.55793383831099, nobs = 1250, Jo/n = 0.04284634707064879, err = 3.453397847085663
-CostJo   : Nonlinear Jo(satwnd_winds_247_272) = 1.688301729163823e-14, nobs = 1178, Jo/n = 1.433193318475232e-17, err = 500000000
-CostJo   : Nonlinear Jo(refl10cm) = 22424.73210287196, nobs = 665900, Jo/n = 0.03367582535346443, err = 6.684829747407143
-CostJo   : Nonlinear Jo(abi_g16) = 143.512809226814, nobs = 9822, Jo/n = 0.01461136318741743, err = 1.742763956287462
-CostJo   : Nonlinear Jo(abi_g18) = 111.003191739543, nobs = 9113, Jo/n = 0.01218075186431944, err = 1.699573624400006
-CostJo   : Nonlinear Jo(amsua_n19) = 1496.433799898607, nobs = 9284, Jo/n = 0.1611841662967047, err = 7.412216605049395
-CostJo   : Nonlinear Jo(amsua_metop-b) = 1803.118583585477, nobs = 11395, Jo/n = 0.1582376993054389, err = 0.3016689803892381
-CostJo   : Nonlinear Jo(amsua_metop-c) = 4646.41454890203, nobs = 38328, Jo/n = 0.1212276807791179, err = 10.10865859893125
-CostJo   : Nonlinear Jo(atms_npp) = 5135.92621491208, nobs = 144518, Jo/n = 0.03553831505357174, err = 5.615065355066728
-CostJo   : Nonlinear Jo(atms_n20) = 485.8443327575598, nobs = 10406, Jo/n = 0.0466888653428368, err = 5.786447252020835
-CostJo   : Nonlinear Jo(atms_n21) = 12448.80092737356, nobs = 158816, Jo/n = 0.07838505520459875, err = 5.710115625950182
+CostJo   : Nonlinear Jo(sfcshp_winds_280) = 110.0351893118408, nobs = 1110, Jo/n = 0.09913080118183858, err = 2.706651203539315
+CostJo   : Nonlinear Jo(sfcshp_winds_282) = 1.465634135108288, nobs = 20, Jo/n = 0.07328170675541439, err = 1.083326362584428
+CostJo   : Nonlinear Jo(sfcshp_winds_284) = 11.13223010108974, nobs = 64, Jo/n = 0.1739410953295271, err = 1.698550827616681
+CostJo   : Nonlinear Jo(satwnd_winds_245_270) = 101.6632005819515, nobs = 3556, Jo/n = 0.02858920151348467, err = 1.987788928831038
+CostJo   : Nonlinear Jo(satwnd_winds_246_270) = 132.0566913358574, nobs = 2092, Jo/n = 0.0631246134492626, err = 3.465311842676334
+CostJo   : Nonlinear Jo(satwnd_winds_247_270) = 2.681957970489442e-14, nobs = 1340, Jo/n = 2.001461172007046e-17, err = 500000000
+CostJo   : Nonlinear Jo(satwnd_winds_245_272) = 96.4768743032043, nobs = 4710, Jo/n = 0.02048341280322809, err = 1.951213884741915
+CostJo   : Nonlinear Jo(satwnd_winds_246_272) = 52.9811403698848, nobs = 1214, Jo/n = 0.04364179602132191, err = 3.453235246511275
+CostJo   : Nonlinear Jo(satwnd_winds_247_272) = 1.688325710410932e-14, nobs = 1178, Jo/n = 1.433213676070401e-17, err = 500000000
+CostJo   : Nonlinear Jo(refl10cm) = 22426.24505841589, nobs = 665900, Jo/n = 0.03367809739963341, err = 6.684829698695456
+CostJo   : Nonlinear Jo(abi_g16) = 143.5246902884163, nobs = 9822, Jo/n = 0.01461257282512893, err = 1.742763956287462
+CostJo   : Nonlinear Jo(abi_g18) = 110.9930466873892, nobs = 9113, Jo/n = 0.01217963861378132, err = 1.699573624400006
+CostJo   : Nonlinear Jo(amsua_n19) = 1496.402815945118, nobs = 9284, Jo/n = 0.1611808289471261, err = 7.409455885162118
+CostJo   : Nonlinear Jo(amsua_metop-b) = 1803.017873903674, nobs = 11395, Jo/n = 0.158228861246483, err = 0.3016689803892381
+CostJo   : Nonlinear Jo(amsua_metop-c) = 4645.107457361097, nobs = 38334, Jo/n = 0.1211746088944826, err = 10.10972367363335
+CostJo   : Nonlinear Jo(atms_npp) = 5134.010387798892, nobs = 144463, Jo/n = 0.03553858349749688, err = 5.607115889881588
+CostJo   : Nonlinear Jo(atms_n20) = 485.8640769175653, nobs = 10406, Jo/n = 0.04669076272511679, err = 5.786075190483103
+CostJo   : Nonlinear Jo(atms_n21) = 12448.29780657965, nobs = 158797, Jo/n = 0.07839126561949941, err = 5.705919247771218
 CostJo   : Nonlinear Jo(iasi_metop-b) = 0 --- No Observations
-CostJo   : Nonlinear Jo(iasi_metop-c) = 9311.538673745317, nobs = 125084, Jo/n = 0.07444228417499694, err = 0.9872546203223592
-CostFunction: Nonlinear J = 78949.6719874564
-DRPCGMinimizer: reduction in residual norm = 0.139356507528096
+CostJo   : Nonlinear Jo(iasi_metop-c) = 9310.297346354339, nobs = 124952, Jo/n = 0.0745109909913754, err = 0.9872669206746751
+CostFunction: Nonlinear J = 78930.18972977356
+DRPCGMinimizer: reduction in residual norm = 0.1390471869175242
 CostFunction::addIncrement: Analysis: 
 ----------------------------------------------------------------------------------------------------
 State print | number of fields = 31 | cube sphere face size: C3950
-air_pressure_at_surface                      | Min:+5.2542909548660718e+04 Max:+1.0323204735942579e+05 RMS:+9.9412854226215539e+04
-air_pressure_thickness                       | Min:+1.1172838690193858e+02 Max:+3.3590440064745462e+03 RMS:+1.8381656352581847e+03
-air_temperature                              | Min:+1.6473050879564329e+02 Max:+3.1724702984607296e+02 RMS:+2.5575007052695847e+02
-air_temperature_at_2m                        | Min:+2.5148503724814776e+02 Max:+3.1649529034411984e+02 RMS:+2.8700978186160307e+02
+air_pressure_at_surface                      | Min:+5.2542906752230614e+04 Max:+1.0323204655700721e+05 RMS:+9.9412852358879900e+04
+air_pressure_thickness                       | Min:+1.1172838095562162e+02 Max:+3.3590439751258136e+03 RMS:+1.8381655971926814e+03
+air_temperature                              | Min:+1.6473051379154640e+02 Max:+3.1724709628646229e+02 RMS:+2.5575019669781980e+02
+air_temperature_at_2m                        | Min:+2.5148510857691690e+02 Max:+3.1649535678450917e+02 RMS:+2.8700988719508700e+02
 cloud_droplet_number_concentration           | Min:+0.0000000000000000e+00 Max:+1.9902287360000000e+09 RMS:+4.4757042524116620e+07
 cloud_ice_number_concentration               | Min:+0.0000000000000000e+00 Max:+3.2640734000000000e+07 RMS:+1.4277455666642883e+05
-cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+5.7696011194993575e-03 RMS:+4.1333551105268317e-06
-cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+7.2925052521721004e-03 RMS:+4.7988072271197397e-05
-eastward_wind                                | Min:-6.8714023851106290e+01 Max:+7.8896329481624605e+01 RMS:+1.1934498903565354e+01
-eastward_wind_at_surface                     | Min:-3.0888490513058219e+01 Max:+2.6457850887230975e+01 RMS:+4.8333681857505999e+00
-equivalent_reflectivity_factor               | Min:-5.8268203466547526e+01 Max:+7.7465879297134109e+01 RMS:+3.2196956684909011e+00
+cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+5.7696011072519288e-03 RMS:+4.1333270752125951e-06
+cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+7.2924367383345136e-03 RMS:+4.7988799871519227e-05
+eastward_wind                                | Min:-6.8713999692133683e+01 Max:+7.8896457761925561e+01 RMS:+1.1934419383986175e+01
+eastward_wind_at_surface                     | Min:-3.0888705962538065e+01 Max:+2.6457863164461042e+01 RMS:+4.8333664148686228e+00
+equivalent_reflectivity_factor               | Min:-5.8268095656798444e+01 Max:+7.7465854755484955e+01 RMS:+3.2197062301671746e+00
 geopotential_at_surface                      | Min:-1.7408297364935633e-14 Max:+4.9638152343750000e+04 RMS:+5.2828539295268865e+03
-graupel                                      | Min:+0.0000000000000000e+00 Max:+2.1974820049609413e-02 RMS:+3.2196175255366258e-05
-northward_wind                               | Min:-7.0203745173778742e+01 Max:+6.0007317504865576e+01 RMS:+6.7640662176930428e+00
-northward_wind_at_surface                    | Min:-2.0404096799909645e+01 Max:+1.7792653630101459e+01 RMS:+3.8939575619207556e+00
-ozone_mass_mixing_ratio                      | Min:+0.0000000000000000e+00 Max:+1.6413063349318691e-05 RMS:+4.2317588960158063e-06
+graupel                                      | Min:+0.0000000000000000e+00 Max:+2.1974820189866000e-02 RMS:+3.2196094939898142e-05
+northward_wind                               | Min:-7.0205656208072753e+01 Max:+6.0010530547495030e+01 RMS:+6.7644839078927141e+00
+northward_wind_at_surface                    | Min:-2.0404103076795913e+01 Max:+1.7791437374826309e+01 RMS:+3.8939611551875251e+00
+ozone_mass_mixing_ratio                      | Min:+0.0000000000000000e+00 Max:+1.6413063349318691e-05 RMS:+4.2317591708349422e-06
 rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+9.3413762500000000e+05 RMS:+5.4959789124151109e+02
-rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.3171896313231859e-02 RMS:+3.4397114750829250e-05
+rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.3172039650745135e-02 RMS:+3.4397013198643963e-05
 ratio_of_wind_at_surface_adjacent_layer_to_w | Min:+1.0009140968322754e+00 Max:+1.1139839887619019e+00 RMS:+1.0174489281427452e+00
 sheleg                                       | Min:+0.0000000000000000e+00 Max:+7.0814703369140625e+02 RMS:+2.2031516831633436e+01
 skin_temperature_at_surface                  | Min:+2.3840284729003906e+02 Max:+3.1544363403320312e+02 RMS:+2.8741722380484441e+02
 slmsk                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+00 RMS:+8.0798418518359505e-01
 smois                                        | Min:+2.0000000949949026e-03 Max:+1.0000000000000000e+00 RMS:+8.5431368482909886e-01
-snow_water                                   | Min:+0.0000000000000000e+00 Max:+8.4021725055162134e-03 RMS:+7.0756173625555392e-05
+snow_water                                   | Min:+0.0000000000000000e+00 Max:+8.4021887416035196e-03 RMS:+7.0753765957600411e-05
 stype                                        | Min:+0.0000000000000000e+00 Max:+1.6000000000000000e+01 RMS:+4.1249108416397071e+00
 tslb                                         | Min:+9.3837173461914062e+01 Max:+3.6366830444335938e+02 RMS:+2.8515249429973397e+02
 upward_air_velocity                          | Min:-1.7817825317382812e+01 Max:+6.1858951568603516e+01 RMS:+1.3187973675294329e-01
 vfrac                                        | Min:+0.0000000000000000e+00 Max:+1.0000000000000000e+00 RMS:+1.9895199764559454e-01
 vtype                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+01 RMS:+5.8243076970592345e+00
-water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.7962275451118738e-02 RMS:+5.3037989889439452e-03
-water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.9363265862757951e-02 RMS:+1.0453824607533291e-02
+water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.7962255219798084e-02 RMS:+5.3038454204364155e-03
+water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.9363245631437298e-02 RMS:+1.0453867795278607e-02
 ----------------------------------------------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -0.5930730104446411,  Max= 0.4318963043775679,  Norm= 0.9747486179715752
-   lapseRate_order_2:  Min= -0.3981029987335205,  Max= 0.6178179979324341,  Norm= 1.023187564883681
-           lapseRate:  Min= 0.0863470406311842,  Max= 0.8076580166816711,  Norm= 0.9437115027419476
-  emissivityJacobian:  Min= -0.01960692805199268,  Max= 1.557321879110662,  Norm= 1.558397571796002
-sensorScanAngle_order_4:  Min= -3.133533000946045,  Max= 0.02145247641006509,  Norm= 4.719600742532366
-sensorScanAngle_order_3:  Min= -0.3406580090522766,  Max= 8.756513595581055,  Norm= 12.69162775310329
-sensorScanAngle_order_2:  Min= -9.161121368408203,  Max= 2.089296102523804,  Norm= 12.84235786923757
-     sensorScanAngle:  Min= -1.678300023078918,  Max= 4.278260231018066,  Norm= 6.690072054211827
+            constant:  Min= -0.5930730104446411,  Max= 0.4318964487409083,  Norm= 0.9747486860117158
+   lapseRate_order_2:  Min= -0.3981029987335205,  Max= 0.6178179979324341,  Norm= 1.02318756847884
+           lapseRate:  Min= 0.08634693638414577,  Max= 0.8076580166816711,  Norm= 0.9437115438991105
+  emissivityJacobian:  Min= -0.0196068630003988,  Max= 1.557322279660208,  Norm= 1.558397956000122
+sensorScanAngle_order_4:  Min= -3.133533000946045,  Max= 0.02145282951913346,  Norm= 4.719600773928201
+sensorScanAngle_order_3:  Min= -0.3406580090522766,  Max= 8.756513595581055,  Norm= 12.69162773774383
+sensorScanAngle_order_2:  Min= -9.161121368408203,  Max= 2.089296102523804,  Norm= 12.84235786019972
+     sensorScanAngle:  Min= -1.678300023078918,  Max= 4.278260231018066,  Norm= 6.690072076616566
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -0.1699096765128325,  Max= 0.3883680105209351,  Norm= 0.5848912891822827
-   lapseRate_order_2:  Min= -0.4668599963188171,  Max= 0.3315469920635223,  Norm= 0.7338459384944999
-           lapseRate:  Min= -0.06235500052571297,  Max= 0.2223359942436218,  Norm= 0.4488662521483738
-  emissivityJacobian:  Min= -0.06834518527678661,  Max= 2.033642801567682,  Norm= 2.035571206953513
-sensorScanAngle_order_4:  Min= -0.372518002986908,  Max= 0.6741399765014648,  Norm= 1.196835196659643
-sensorScanAngle_order_3:  Min= -0.6276729702949524,  Max= 0.4025000035762787,  Norm= 1.242219755872125
-sensorScanAngle_order_2:  Min= -1.072016954421997,  Max= 0.7148740291595459,  Norm= 1.918101383533676
-     sensorScanAngle:  Min= -0.1476922150148535,  Max= 1.14900803565979,  Norm= 2.045552464252266
+            constant:  Min= -0.1699057287787175,  Max= 0.3883680105209351,  Norm= 0.5848908372240073
+   lapseRate_order_2:  Min= -0.4668599963188171,  Max= 0.3315469920635223,  Norm= 0.7338462369251956
+           lapseRate:  Min= -0.06235500052571297,  Max= 0.2223359942436218,  Norm= 0.448867980039779
+  emissivityJacobian:  Min= -0.0683459161227874,  Max= 2.03364290806212,  Norm= 2.035571336212641
+sensorScanAngle_order_4:  Min= -0.372518002986908,  Max= 0.6741399765014648,  Norm= 1.196836063688995
+sensorScanAngle_order_3:  Min= -0.6276729702949524,  Max= 0.4025000035762787,  Norm= 1.242218624051626
+sensorScanAngle_order_2:  Min= -1.072016954421997,  Max= 0.7148740291595459,  Norm= 1.918100135989761
+     sensorScanAngle:  Min= -0.1476919758634294,  Max= 1.14900803565979,  Norm= 2.045553261261307
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.286906957626343,  Max= 4.985091589318388,  Norm= 5.691795980875741
-   lapseRate_order_2:  Min= -4.331529111682981,  Max= 5.6882914710447,  Norm= 7.798315645603184
-           lapseRate:  Min= -2.267449687240255,  Max= 1.489648044177317,  Norm= 3.745595325810393
-  emissivityJacobian:  Min= -5.636494159698486,  Max= 53.24392700195312,  Norm= 61.6402275592524
-sensorScanAngle_order_4:  Min= -7.98734029927202,  Max= 4.051217999825852,  Norm= 15.81354668376196
-sensorScanAngle_order_3:  Min= -1.364372269852746,  Max= 2.943438428245945,  Norm= 3.901603942149781
-sensorScanAngle_order_2:  Min= -2.342224708450105,  Max= 12.32775964403118,  Norm= 14.88050836461263
-     sensorScanAngle:  Min= -0.8553832630612241,  Max= 0.0507969025585313,  Norm= 1.458928896346471
+            constant:  Min= -1.286906957626343,  Max= 4.985089616488594,  Norm= 5.691792219684679
+   lapseRate_order_2:  Min= -4.331532627901522,  Max= 5.688630788044391,  Norm= 7.798569018777165
+           lapseRate:  Min= -2.26739866256777,  Max= 1.489634971815637,  Norm= 3.745554593513409
+  emissivityJacobian:  Min= -5.636494159698486,  Max= 53.24392700195312,  Norm= 61.64072632184303
+sensorScanAngle_order_4:  Min= -7.987339916267382,  Max= 4.051271782335321,  Norm= 15.81355872354689
+sensorScanAngle_order_3:  Min= -1.364386018637266,  Max= 2.943459669351642,  Norm= 3.901628160759807
+sensorScanAngle_order_2:  Min= -2.34219267988225,  Max= 12.32773089485451,  Norm= 14.88050193484606
+     sensorScanAngle:  Min= -0.8553944655836635,  Max= 0.05079588859733921,  Norm= 1.458935304702112
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.017029047012329,  Max= 5.473200798034668,  Norm= 6.041090059783977
-   lapseRate_order_2:  Min= -0.04256099835038185,  Max= 0.01482999976724386,  Norm= 0.06772641373499075
-           lapseRate:  Min= -0.08301363379199493,  Max= 0.1905740052461624,  Norm= 0.2327598173704449
-  emissivityJacobian:  Min= -0.2107186444157193,  Max= 65.80697631835938,  Norm= 72.27187008123562
-sensorScanAngle_order_4:  Min= -4.111810207366943,  Max= 3.194360017776489,  Norm= 7.977546001119785
-sensorScanAngle_order_3:  Min= -4.448944091796875,  Max= 2.176019906997681,  Norm= 5.80856093645609
-sensorScanAngle_order_2:  Min= -3.629050016403198,  Max= 4.395469188690186,  Norm= 6.848456601512503
-     sensorScanAngle:  Min= -0.8942109942436218,  Max= 0.5390170216560364,  Norm= 1.467694672893295
+            constant:  Min= -1.017029047012329,  Max= 5.473200798034668,  Norm= 6.04108921737092
+   lapseRate_order_2:  Min= -0.04256099835038185,  Max= 0.01482999976724386,  Norm= 0.06772692147979681
+           lapseRate:  Min= -0.08301947590895202,  Max= 0.1905740052461624,  Norm= 0.2327624375671062
+  emissivityJacobian:  Min= -0.2106020500804575,  Max= 65.80697631835938,  Norm= 72.27178663643129
+sensorScanAngle_order_4:  Min= -4.111810207366943,  Max= 3.194360017776489,  Norm= 7.977540463045378
+sensorScanAngle_order_3:  Min= -4.448944091796875,  Max= 2.176019906997681,  Norm= 5.808561513001636
+sensorScanAngle_order_2:  Min= -3.629050016403198,  Max= 4.395469188690186,  Norm= 6.848456184056788
+     sensorScanAngle:  Min= -0.8942109942436218,  Max= 0.5390170216560364,  Norm= 1.467694740299875
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.356382804748851,  Max= 5.725358750947713,  Norm= 6.636802106163563
-   lapseRate_order_2:  Min= -4.607469372649288,  Max= 2.190175036585856,  Norm= 5.531366655345133
-           lapseRate:  Min= -1.231475401544964,  Max= 1.626651954176862,  Norm= 2.538494065667267
-  emissivityJacobian:  Min= -9.592052459716797,  Max= 62.53194427490234,  Norm= 70.17542565527617
-sensorScanAngle_order_4:  Min= -4.037453550280854,  Max= 9.084227374510764,  Norm= 14.26917656071795
-sensorScanAngle_order_3:  Min= -1.794723440205654,  Max= 1.519061321865804,  Norm= 4.119445882073887
-sensorScanAngle_order_2:  Min= -1.209041956847853,  Max= 12.56462089968667,  Norm= 14.53286045001284
-     sensorScanAngle:  Min= -0.2204569914754917,  Max= 0.5195747996116363,  Norm= 0.8516654141599037
+            constant:  Min= -1.356544103877403,  Max= 5.725358750959114,  Norm= 6.636827873795347
+   lapseRate_order_2:  Min= -4.60755713754062,  Max= 2.191019632063246,  Norm= 5.531799682899821
+           lapseRate:  Min= -1.230951289203277,  Max= 1.626676194642529,  Norm= 2.538226684200353
+  emissivityJacobian:  Min= -9.592052459716797,  Max= 62.53194427490234,  Norm= 70.17478974206576
+sensorScanAngle_order_4:  Min= -4.037350900014608,  Max= 9.084161185123078,  Norm= 14.26888609910793
+sensorScanAngle_order_3:  Min= -1.794698998305127,  Max= 1.518931929008456,  Norm= 4.119280522888299
+sensorScanAngle_order_2:  Min= -1.209161891829557,  Max= 12.56403589095455,  Norm= 14.53233765733248
+     sensorScanAngle:  Min= -0.2204569914762425,  Max= 0.5195468049237918,  Norm= 0.8516653107068993
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -3.129977374804273,  Max= 5.932653903961182,  Norm= 7.991613464732219
-   lapseRate_order_2:  Min= -7.426192284673066,  Max= 0.196453024734666,  Norm= 9.399856887269392
-           lapseRate:  Min= -1.559318631074836,  Max= 1.329440353319785,  Norm= 2.533995331196842
-  emissivityJacobian:  Min= -11.40956317404346,  Max= 28.42764663696289,  Norm= 33.38130464968295
-sensorScanAngle_order_4:  Min= -11.41372966766357,  Max= 2.199877266321081,  Norm= 14.9088789980025
-sensorScanAngle_order_3:  Min= -2.660493252106678,  Max= 5.157439231872559,  Norm= 6.662709055524342
-sensorScanAngle_order_2:  Min= -2.002721151251619,  Max= 11.69763116187526,  Norm= 18.98817203300157
-     sensorScanAngle:  Min= -0.6364780068397522,  Max= 0.09610367135528196,  Norm= 0.7898929067633251
+            constant:  Min= -3.129804921683596,  Max= 5.932653903961182,  Norm= 7.990751949924595
+   lapseRate_order_2:  Min= -7.42531201234266,  Max= 0.1975152593305922,  Norm= 9.397949501725577
+           lapseRate:  Min= -1.558000634304275,  Max= 1.3289275226046,  Norm= 2.532623684580744
+  emissivityJacobian:  Min= -11.40957517761938,  Max= 28.42764663696289,  Norm= 33.38127488044159
+sensorScanAngle_order_4:  Min= -11.41372966766357,  Max= 2.200024081971331,  Norm= 14.90730370735766
+sensorScanAngle_order_3:  Min= -2.661254446874872,  Max= 5.157439231872559,  Norm= 6.663210720104064
+sensorScanAngle_order_2:  Min= -2.002632016897157,  Max= 11.69915404118602,  Norm= 18.99017306605108
+     sensorScanAngle:  Min= -0.6364780068397522,  Max= 0.09613273932663138,  Norm= 0.7906259459364875
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -3.19121016065566,  Max= 6.005035877227783,  Norm= 8.424771940700072
-   lapseRate_order_2:  Min= -15.24887165375858,  Max= 0.3792220056056976,  Norm= 16.02647826459731
-           lapseRate:  Min= -1.37583393894396,  Max= 2.297945363743808,  Norm= 4.164279920412514
-  emissivityJacobian:  Min= -12.88235664367676,  Max= 25.01142501831055,  Norm= 32.4019610245792
-sensorScanAngle_order_4:  Min= -9.488522529602051,  Max= 7.170119837496197,  Norm= 15.04110862757219
-sensorScanAngle_order_3:  Min= -3.319338600042559,  Max= -0.05408517501453693,  Norm= 5.102430284777146
-sensorScanAngle_order_2:  Min= -0.7287600427853699,  Max= 10.82121538546895,  Norm= 16.80936805574126
-     sensorScanAngle:  Min= -0.5045429879986632,  Max= 0.676842987537384,  Norm= 1.087004617123969
+            constant:  Min= -3.191220202077381,  Max= 6.005035877227783,  Norm= 8.424736698857036
+   lapseRate_order_2:  Min= -15.24883981331233,  Max= 0.3792220056056976,  Norm= 16.02643448087828
+           lapseRate:  Min= -1.375832058172298,  Max= 2.298106646507863,  Norm= 4.1644159892139
+  emissivityJacobian:  Min= -12.88235664367676,  Max= 25.01142501831055,  Norm= 32.40196121438724
+sensorScanAngle_order_4:  Min= -9.488522529602051,  Max= 7.169999343248837,  Norm= 15.04091569192062
+sensorScanAngle_order_3:  Min= -3.319421344408018,  Max= -0.05403927005171856,  Norm= 5.102246086647781
+sensorScanAngle_order_2:  Min= -0.7287297614370822,  Max= 10.82116288636365,  Norm= 16.80956194332665
+     sensorScanAngle:  Min= -0.5045251172122875,  Max= 0.676842987537384,  Norm= 1.087033292322903
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -0.897075731090284,  Max= 4.791766166687012,  Norm= 5.439832226411589
-   lapseRate_order_2:  Min= -2.095829360028299,  Max= 8.891053318208716,  Norm= 12.78992236362009
-           lapseRate:  Min= -1.33643479969722,  Max= 2.467325627101273,  Norm= 3.896744940155966
-  emissivityJacobian:  Min= -20.56345946980332,  Max= 21.14408415691251,  Norm= 33.40914625051361
-sensorScanAngle_order_4:  Min= -43.08088633414859,  Max= 24.60102999405305,  Norm= 69.11231973449046
-sensorScanAngle_order_3:  Min= -4.319447994232178,  Max= 0.5963967229882424,  Norm= 6.093372374062742
-sensorScanAngle_order_2:  Min= -23.61864974905941,  Max= 4.07009827264974,  Norm= 34.0738449474232
-     sensorScanAngle:  Min= -0.2118361006957564,  Max= 1.267919609307567,  Norm= 2.037783328764212
+            constant:  Min= -0.8970694248739775,  Max= 4.791766166687012,  Norm= 5.439667980751299
+   lapseRate_order_2:  Min= -2.095698112192546,  Max= 8.892136477402474,  Norm= 12.79057701107404
+           lapseRate:  Min= -1.336273626414369,  Max= 2.46822476933824,  Norm= 3.89836153606293
+  emissivityJacobian:  Min= -20.56344083415797,  Max= 21.14417096597894,  Norm= 33.40910179055467
+sensorScanAngle_order_4:  Min= -43.08160902483211,  Max= 24.60412694163505,  Norm= 69.11515488231576
+sensorScanAngle_order_3:  Min= -4.319447994232178,  Max= 0.5961180234308201,  Norm= 6.091745774977214
+sensorScanAngle_order_2:  Min= -23.61837493922593,  Max= 4.07259170080783,  Norm= 34.07513768060326
+     sensorScanAngle:  Min= -0.2116554992903147,  Max= 1.269044874550989,  Norm= 2.038751919254469
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
@@ -411,77 +411,77 @@ sensorScanAngle_order_2:  Min= -1.937749981880188,  Max= 2.57807993888855,  Norm
 ---------------------------------------------------------------
 Obs bias coefficients: 
 ---------------------------------------------------------------
-            constant:  Min= -1.246654033660889,  Max= 5.636725902557373,  Norm= 13.55097426460982
-   lapseRate_order_2:  Min= -10.45708274841309,  Max= 0.457275003194809,  Norm= 29.66146986710924
-           lapseRate:  Min= -2.115154027938843,  Max= 2.220607995986938,  Norm= 8.024049165867702
-  emissivityJacobian:  Min= -36.49983596801758,  Max= 86.06784820556641,  Norm= 103.8161913742979
-sensorScanAngle_order_4:  Min= -2.013627052307129,  Max= 4.499519824981689,  Norm= 18.88853158572754
-sensorScanAngle_order_3:  Min= -1.634034991264343,  Max= 1.61526894569397,  Norm= 14.00018018178859
-sensorScanAngle_order_2:  Min= -6.114565849304199,  Max= 3.781960010528564,  Norm= 11.22077191163429
-     sensorScanAngle:  Min= -0.2015859931707382,  Max= 0.9586150050163269,  Norm= 6.557046762318376
+            constant:  Min= -1.246654033660889,  Max= 5.636725902557373,  Norm= 13.5509584112805
+   lapseRate_order_2:  Min= -10.45708274841309,  Max= 0.457275003194809,  Norm= 29.66146861378709
+           lapseRate:  Min= -2.115154027938843,  Max= 2.220607995986938,  Norm= 8.024055546874887
+  emissivityJacobian:  Min= -36.49983596801758,  Max= 86.06784820556641,  Norm= 103.8150525974082
+sensorScanAngle_order_4:  Min= -2.013627052307129,  Max= 4.499519824981689,  Norm= 18.8886064759794
+sensorScanAngle_order_3:  Min= -1.634034991264343,  Max= 1.61526894569397,  Norm= 14.00021193310644
+sensorScanAngle_order_2:  Min= -6.114565849304199,  Max= 3.781960010528564,  Norm= 11.22072455007388
+     sensorScanAngle:  Min= -0.2015859931707382,  Max= 0.9586150050163269,  Norm= 6.557034459767621
 ---------------------------------------------------------------
-CostJo   : Nonlinear Jo(adpupa_airTemperature_120) = 818.3329091131941, nobs = 33220, Jo/n = 0.02463374199618285, err = 3.000861668015565
+CostJo   : Nonlinear Jo(adpupa_airTemperature_120) = 818.3097041087599, nobs = 33220, Jo/n = 0.02463304347106442, err = 3.000861668015565
 CostJo   : Nonlinear Jo(adpupa_airTemperature_132) = 0 --- No Observations
-CostJo   : Nonlinear Jo(adpupa_specificHumidity_120) = 549.1563340978767, nobs = 32343, Jo/n = 0.01697914028067516, err = 0.00148883509806381
+CostJo   : Nonlinear Jo(adpupa_specificHumidity_120) = 549.2097140181639, nobs = 32343, Jo/n = 0.01698079071261676, err = 0.00148883509806381
 CostJo   : Nonlinear Jo(adpupa_specificHumidity_132) = 0 --- No Observations
-CostJo   : Nonlinear Jo(adpupa_stationPressure_120) = 46.4769687607713, nobs = 221, Jo/n = 0.2103030260668385, err = 70.91844725909985
-CostJo   : Nonlinear Jo(adpupa_winds_220) = 3370.979512237297, nobs = 74950, Jo/n = 0.04497637774832951, err = 6.732773240441818
+CostJo   : Nonlinear Jo(adpupa_stationPressure_120) = 46.47513262418446, nobs = 221, Jo/n = 0.2102947177564908, err = 70.91844725909985
+CostJo   : Nonlinear Jo(adpupa_winds_220) = 3371.035576439634, nobs = 74950, Jo/n = 0.04497712576970826, err = 6.732773240441818
 CostJo   : Nonlinear Jo(adpupa_winds_232) = 0 --- No Observations
-CostJo   : Nonlinear Jo(aircar_airTemperature_133) = 3249.69137859636, nobs = 30011, Jo/n = 0.1082833420611229, err = 0.8924407610855859
-CostJo   : Nonlinear Jo(aircar_specificHumidity_133) = 376.7200775060084, nobs = 3862, Jo/n = 0.09754533337804462, err = 0.001828008583281195
-CostJo   : Nonlinear Jo(aircar_winds_233) = 6307.994886556833, nobs = 63848, Jo/n = 0.09879706312737804, err = 2.378950932500514
-CostJo   : Nonlinear Jo(aircft_airTemperature_130) = 8.810779802860885, nobs = 116, Jo/n = 0.07595499830052488, err = 1.241755000951812
-CostJo   : Nonlinear Jo(aircft_airTemperature_131) = 25.26137057122914, nobs = 208, Jo/n = 0.1214488969770632, err = 0.8634425758584514
-CostJo   : Nonlinear Jo(aircft_airTemperature_134) = 3.913406780209985, nobs = 34, Jo/n = 0.1151001994179407, err = 1.431627513015406
+CostJo   : Nonlinear Jo(aircar_airTemperature_133) = 3249.216763318259, nobs = 30011, Jo/n = 0.1082675273505801, err = 0.8924407610855859
+CostJo   : Nonlinear Jo(aircar_specificHumidity_133) = 376.7913372516658, nobs = 3862, Jo/n = 0.0975637848916794, err = 0.001828008583281195
+CostJo   : Nonlinear Jo(aircar_winds_233) = 6306.605850363367, nobs = 63848, Jo/n = 0.09877530776787631, err = 2.378950932500514
+CostJo   : Nonlinear Jo(aircft_airTemperature_130) = 8.811334319817474, nobs = 116, Jo/n = 0.07595977861911615, err = 1.241755000951812
+CostJo   : Nonlinear Jo(aircft_airTemperature_131) = 25.26256095499728, nobs = 208, Jo/n = 0.1214546199759484, err = 0.8634425758584514
+CostJo   : Nonlinear Jo(aircft_airTemperature_134) = 3.913723624412742, nobs = 34, Jo/n = 0.1151095183650807, err = 1.431627513015406
 CostJo   : Nonlinear Jo(aircft_airTemperature_135) = 0 --- No Observations
-CostJo   : Nonlinear Jo(aircft_specificHumidity_134) = 4.156688323995122, nobs = 24, Jo/n = 0.1731953468331301, err = 0.0007734797294500456
-CostJo   : Nonlinear Jo(aircft_winds_230) = 3.781505042285348, nobs = 48, Jo/n = 0.07878135504761143, err = 3.295099973678589
-CostJo   : Nonlinear Jo(aircft_winds_231) = 11.16758100719532, nobs = 414, Jo/n = 0.02697483335071333, err = 5.656700134277344
-CostJo   : Nonlinear Jo(aircft_winds_234) = 0.6808846663057521, nobs = 46, Jo/n = 0.01480184057186418, err = 5.225674215393889
+CostJo   : Nonlinear Jo(aircft_specificHumidity_134) = 4.15698886285974, nobs = 24, Jo/n = 0.1732078692858225, err = 0.0007734797294500456
+CostJo   : Nonlinear Jo(aircft_winds_230) = 3.781709677132444, nobs = 48, Jo/n = 0.07878561827359258, err = 3.295099973678589
+CostJo   : Nonlinear Jo(aircft_winds_231) = 11.16745872171294, nobs = 414, Jo/n = 0.02697453797515202, err = 5.656700134277344
+CostJo   : Nonlinear Jo(aircft_winds_234) = 0.6808610133516112, nobs = 46, Jo/n = 0.01480132637720894, err = 5.225674215393889
 CostJo   : Nonlinear Jo(aircft_winds_235) = 0 --- No Observations
-CostJo   : Nonlinear Jo(proflr_winds_227) = 17.51191868349498, nobs = 1291, Jo/n = 0.01356461555654142, err = 6.534705601570837
-CostJo   : Nonlinear Jo(rassda_airTemperature_126) = 9.660793257866038, nobs = 118, Jo/n = 0.08187112930394948, err = 3.071702784285887
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 231.7886918267824, nobs = 1029, Jo/n = 0.2252562602787001, err = 0.7527999877929688
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 10.88417776957412, nobs = 376, Jo/n = 0.02894728130205882, err = 3459492030.108319
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 436.0135220759126, nobs = 2398, Jo/n = 0.1818238207155599, err = 1.129250049591064
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 100.9842183003723, nobs = 1041, Jo/n = 0.09700693400612133, err = 0.001763929874934677
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 10.88606521854224, nobs = 370, Jo/n = 0.02942179788795201, err = 0.001505717902169464
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 250.1256032146524, nobs = 2381, Jo/n = 0.1050506523371073, err = 0.001940048315138784
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 203.894565953723, nobs = 1046, Jo/n = 0.1949278833209589, err = 56.70256926367352
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 211.3358354629348, nobs = 2461, Jo/n = 0.08587396808733636, err = 55.26302608878866
-CostJo   : Nonlinear Jo(adpsfc_winds_281) = 188.6672303739432, nobs = 2006, Jo/n = 0.09405146080455792, err = 1.746895402963352
-CostJo   : Nonlinear Jo(adpsfc_winds_284) = 23.50880073628431, nobs = 724, Jo/n = 0.03247071924901149, err = 1.873383964599989
-CostJo   : Nonlinear Jo(adpsfc_winds_287) = 519.4741009969129, nobs = 4620, Jo/n = 0.1124402816010634, err = 1.685728316885792
-CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 426.6957852118933, nobs = 13629, Jo/n = 0.03130793053135911, err = 3235787483.722033
-CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 601.4382291028435, nobs = 6557, Jo/n = 0.09172460410291955, err = 0.0036766340583699
-CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 54.49254368074763, nobs = 451, Jo/n = 0.1208260392034316, err = 55.46747651641617
-CostJo   : Nonlinear Jo(msonet_winds_288) = 82.39602566998965, nobs = 1174, Jo/n = 0.07018400823678846, err = 3.098353896289959
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 123.0845570999059, nobs = 481, Jo/n = 0.2558930501037544, err = 1987486842.749896
+CostJo   : Nonlinear Jo(proflr_winds_227) = 17.51249055489069, nobs = 1291, Jo/n = 0.01356505852431502, err = 6.534705601570837
+CostJo   : Nonlinear Jo(rassda_airTemperature_126) = 9.660916320732664, nobs = 118, Jo/n = 0.08187217220959885, err = 3.071702784285887
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 231.7908136069555, nobs = 1029, Jo/n = 0.2252583222613756, err = 0.7527999877929688
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 10.88355920659877, nobs = 376, Jo/n = 0.02894563618776269, err = 3459492030.108319
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 436.0325343683696, nobs = 2398, Jo/n = 0.1818317491110799, err = 1.129250049591064
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 100.9873941556108, nobs = 1041, Jo/n = 0.09700998477964537, err = 0.001763929874934677
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 10.88632652922554, nobs = 370, Jo/n = 0.02942250413304201, err = 0.001505717902169464
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 250.1320700641313, nobs = 2381, Jo/n = 0.1050533683595679, err = 0.001940048315138784
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 203.8972602246305, nobs = 1046, Jo/n = 0.1949304591057653, err = 56.70256926367352
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 211.3447641135297, nobs = 2461, Jo/n = 0.08587759614527823, err = 55.26302608878866
+CostJo   : Nonlinear Jo(adpsfc_winds_281) = 188.6716267347733, nobs = 2006, Jo/n = 0.09405365241015619, err = 1.746895402963352
+CostJo   : Nonlinear Jo(adpsfc_winds_284) = 23.50928806458496, nobs = 724, Jo/n = 0.03247139235439912, err = 1.873383964599989
+CostJo   : Nonlinear Jo(adpsfc_winds_287) = 519.4906155957123, nobs = 4620, Jo/n = 0.1124438561895481, err = 1.685728316885792
+CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 426.7010104707215, nobs = 13629, Jo/n = 0.03130831392403856, err = 3235787483.722033
+CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 601.4463221818093, nobs = 6557, Jo/n = 0.09172583836843209, err = 0.0036766340583699
+CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 54.49303319350921, nobs = 451, Jo/n = 0.1208271245975814, err = 55.46747651641617
+CostJo   : Nonlinear Jo(msonet_winds_288) = 82.39770607578625, nobs = 1174, Jo/n = 0.07018543958755216, err = 3.098353896289959
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 123.0809586481402, nobs = 481, Jo/n = 0.2558855689150525, err = 1987486842.749896
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 7.783811656230352, nobs = 28, Jo/n = 0.2779932734367983, err = 2672612419.124244
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 102.9212158525643, nobs = 389, Jo/n = 0.2645789610605765, err = 0.001294625404323873
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 7.783238379786341, nobs = 28, Jo/n = 0.2779727992780836, err = 2672612419.124244
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 102.9227775688887, nobs = 389, Jo/n = 0.2645829757554981, err = 0.001294625404323873
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 2.084895655241699, nobs = 9, Jo/n = 0.2316550728046332, err = 0.001358644837711014
-CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 229.5900188144251, nobs = 993, Jo/n = 0.231208478161556, err = 40.57492274062498
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 2.08493098870676, nobs = 9, Jo/n = 0.2316589987451956, err = 0.001358644837711014
+CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 229.6258528612142, nobs = 993, Jo/n = 0.2312445648149187, err = 40.57492274062498
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_winds_280) = 97.32603530639598, nobs = 1110, Jo/n = 0.08768111288864502, err = 2.706651203539315
-CostJo   : Nonlinear Jo(sfcshp_winds_282) = 1.661111792679185, nobs = 20, Jo/n = 0.08305558963395923, err = 1.083326362584428
-CostJo   : Nonlinear Jo(sfcshp_winds_284) = 9.820763670416591, nobs = 64, Jo/n = 0.1534494323502592, err = 1.698550827616681
-CostJo   : Nonlinear Jo(satwnd_winds_245_270) = 95.71877151013321, nobs = 3602, Jo/n = 0.02657378442813248, err = 1.987945345379774
-CostJo   : Nonlinear Jo(satwnd_winds_246_270) = 121.2750780946458, nobs = 2228, Jo/n = 0.054432261263306, err = 3.462700706204162
-CostJo   : Nonlinear Jo(satwnd_winds_247_270) = 2.673141355097427e-14, nobs = 1340, Jo/n = 1.994881608281662e-17, err = 500000000
-CostJo   : Nonlinear Jo(satwnd_winds_245_272) = 86.35514141949736, nobs = 4764, Jo/n = 0.01812660399233782, err = 1.951773708870793
-CostJo   : Nonlinear Jo(satwnd_winds_246_272) = 45.92033234589296, nobs = 1250, Jo/n = 0.03673626587671436, err = 3.453397847085663
-CostJo   : Nonlinear Jo(satwnd_winds_247_272) = 1.69612121283582e-14, nobs = 1178, Jo/n = 1.439831250285076e-17, err = 500000000
-CostJo   : Nonlinear Jo(refl10cm) = 21341.58279151771, nobs = 665900, Jo/n = 0.03204923080269967, err = 6.684829747407143
-CostJo   : Nonlinear Jo(abi_g16) = 114.8375191650259, nobs = 9822, Jo/n = 0.01169186715180471, err = 1.742763956287462
-CostJo   : Nonlinear Jo(abi_g18) = 90.58711584284858, nobs = 9113, Jo/n = 0.009940427503878918, err = 1.699573624400006
-CostJo   : Nonlinear Jo(amsua_n19) = 1300.240238779402, nobs = 9284, Jo/n = 0.1400517275721027, err = 7.412216605049395
-CostJo   : Nonlinear Jo(amsua_metop-b) = 1522.029647230095, nobs = 11395, Jo/n = 0.133569955878025, err = 0.3016689803892381
-CostJo   : Nonlinear Jo(amsua_metop-c) = 4161.235483823221, nobs = 38328, Jo/n = 0.1085690744057405, err = 10.10865859893125
-CostJo   : Nonlinear Jo(atms_npp) = 4546.941742997187, nobs = 144518, Jo/n = 0.03146280562280953, err = 5.615065355066728
-CostJo   : Nonlinear Jo(atms_n20) = 433.9720927693927, nobs = 10406, Jo/n = 0.04170402582830989, err = 5.786447252020835
-CostJo   : Nonlinear Jo(atms_n21) = 11336.48909394417, nobs = 158816, Jo/n = 0.07138127829654552, err = 5.710115625950182
+CostJo   : Nonlinear Jo(sfcshp_winds_280) = 97.32866155847205, nobs = 1110, Jo/n = 0.08768347888150635, err = 2.706651203539315
+CostJo   : Nonlinear Jo(sfcshp_winds_282) = 1.661172489093901, nobs = 20, Jo/n = 0.08305862445469506, err = 1.083326362584428
+CostJo   : Nonlinear Jo(sfcshp_winds_284) = 9.821134675728658, nobs = 64, Jo/n = 0.1534552293082603, err = 1.698550827616681
+CostJo   : Nonlinear Jo(satwnd_winds_245_270) = 95.01321513138868, nobs = 3556, Jo/n = 0.02671912686484496, err = 1.987788928831038
+CostJo   : Nonlinear Jo(satwnd_winds_246_270) = 110.4578018085533, nobs = 2092, Jo/n = 0.05280009646680368, err = 3.465311842676334
+CostJo   : Nonlinear Jo(satwnd_winds_247_270) = 2.67356359204199e-14, nobs = 1340, Jo/n = 1.995196710479097e-17, err = 500000000
+CostJo   : Nonlinear Jo(satwnd_winds_245_272) = 86.00585433390407, nobs = 4710, Jo/n = 0.0182602663129308, err = 1.951213884741915
+CostJo   : Nonlinear Jo(satwnd_winds_246_272) = 45.36903410453385, nobs = 1214, Jo/n = 0.03737152726897351, err = 3.453235246511275
+CostJo   : Nonlinear Jo(satwnd_winds_247_272) = 1.69614305579123e-14, nobs = 1178, Jo/n = 1.439849792692046e-17, err = 500000000
+CostJo   : Nonlinear Jo(refl10cm) = 21342.00740678319, nobs = 665900, Jo/n = 0.03204986845890253, err = 6.684829698695456
+CostJo   : Nonlinear Jo(abi_g16) = 114.849998273207, nobs = 9822, Jo/n = 0.0116931376779889, err = 1.742763956287462
+CostJo   : Nonlinear Jo(abi_g18) = 90.57722626668789, nobs = 9113, Jo/n = 0.009939342287576855, err = 1.699573624400006
+CostJo   : Nonlinear Jo(amsua_n19) = 1300.298106659442, nobs = 9284, Jo/n = 0.1400579606483673, err = 7.409455885162118
+CostJo   : Nonlinear Jo(amsua_metop-b) = 1521.860695791134, nobs = 11395, Jo/n = 0.1335551290733772, err = 0.3016689803892381
+CostJo   : Nonlinear Jo(amsua_metop-c) = 4161.460368552493, nobs = 38334, Jo/n = 0.1085579477370609, err = 10.10972367363335
+CostJo   : Nonlinear Jo(atms_npp) = 4543.966551131997, nobs = 144463, Jo/n = 0.0314541893158248, err = 5.607115889881588
+CostJo   : Nonlinear Jo(atms_n20) = 433.9977939225677, nobs = 10406, Jo/n = 0.04170649566813067, err = 5.786075190483103
+CostJo   : Nonlinear Jo(atms_n21) = 11336.38133263094, nobs = 158797, Jo/n = 0.07138914042854048, err = 5.705919247771218
 CostJo   : Nonlinear Jo(iasi_metop-b) = 0 --- No Observations
-CostJo   : Nonlinear Jo(iasi_metop-c) = 8273.581375811062, nobs = 125084, Jo/n = 0.06614420210267549, err = 0.9872546203223592
-CostFunction: Nonlinear J = 72201.92122569703
+CostJo   : Nonlinear Jo(iasi_metop-c) = 8269.861203020289, nobs = 124952, Jo/n = 0.06618430439705078, err = 0.9872669206746751
+CostFunction: Nonlinear J = 72181.67176234025
