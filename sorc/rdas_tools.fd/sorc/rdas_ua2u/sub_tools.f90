@@ -101,7 +101,7 @@
   else if ( trim(formatstr) == "YYYY-MM-DD hh:mm:ss" ) then
      write(hdate,'(i4.4,5(a1,i2.2))')year, '-', month, '-', day, ' ', hour, ':', minute, ':', second
   else if ( trim(formatstr) == "mm/dd/yyyy hh:mm") then
-     write(hdate,'(i,a1,i,a1,i,a1,i,a3)')month,'/',day,'/',year,' ',hour,':',minute
+     write(hdate,'(i2.2,a1,i2.2,a1,i4.4,a1,i2.2,a1,i2.2)')month,'/',day,'/',year,' ',hour,':',minute
   endif
 
   return
@@ -535,11 +535,11 @@
 
   ll_ix = int((max_lon - min_lon)/d_ll) + 1
   ll_jx = int((max_lat - min_lat)/d_ll) + 1
-  write(*,'(a,f,i )')'ll bin size d_ll and max_points:', d_ll, max_points
-  write(*,'(a,3f  )')'min lon for src dst min:', minval(src_lon), minval(dst_lon), min_lon
-  write(*,'(a,3f,i)')'max lon for src dst max:', maxval(src_lon), maxval(dst_lon), max_lon, ll_ix
-  write(*,'(a,3f  )')'min lat for src dst min:', minval(src_lat), minval(dst_lat), min_lat
-  write(*,'(a,3f,i)')'max lat for src dst max:', maxval(src_lat), maxval(dst_lat), max_lat, ll_jx
+  write(*,'(a,f15.7,i12)')'ll bin size d_ll and max_points:', d_ll, max_points
+  write(*,'(a,3f15.7)')'min lon for src dst min:', minval(src_lon), minval(dst_lon), min_lon
+  write(*,'(a,3f15.7,i12)')'max lon for src dst max:', maxval(src_lon), maxval(dst_lon), max_lon, ll_ix
+  write(*,'(a,3f15.7)')'min lat for src dst min:', minval(src_lat), minval(dst_lat), min_lat
+  write(*,'(a,3f15.7,i12)')'max lat for src dst max:', maxval(src_lat), maxval(dst_lat), max_lat, ll_jx
   allocate ( ll_lon(ll_ix), ll_lat(ll_jx))
   do i = 1, ll_ix
      ll_lon(i) = min_lon + (i-1)*d_ll
@@ -863,17 +863,17 @@
      !     (j == int(jxo/4) .or. j == int(jxo/2) .or. j == jxo-1) .and. k==1 .and. n==1 ) then
      if ( i == int(ixo/2) .and.j == int(jxo/2) .and. k==1 .and. n==1 ) then
         if (debug_level>20) write(*,'(a,   5i10)')'--combine_grids_for_remap: ',i,j, gw(i,j)%src_points, gw(i,j)%dst_points, ncount
-        if (debug_level>20) write(*,'(a,  90i10)')'--             src_points: ', ((gw(i,j)%src_x(n1), gw(i,j)%src_y(n1)),n1=1,gw(i,j)%src_points)
-        if (debug_level>20) write(*,'(a,90e)')    '--             src_weight: ', ((gw(i,j)%src_weight(n1)),n1=1,gw(i,j)%src_points)
-        write(*,'(a,90e)')    '--             src_values: ', ( fdat_src(gw(i,j)%src_x(n1),gw(i,j)%src_y(n1),k,n),n1=1,gw(i,j)%src_points)
+        if (debug_level>20) write(*,'(a,  90i10)')'--             src_points: ', (gw(i,j)%src_x(n1), gw(i,j)%src_y(n1),n1=1,gw(i,j)%src_points)
+        if (debug_level>20) write(*,'(a,90e15.7)')    '--             src_weight: ', ((gw(i,j)%src_weight(n1)),n1=1,gw(i,j)%src_points)
+        write(*,'(a,90e15.7)')    '--             src_values: ', ( fdat_src(gw(i,j)%src_x(n1),gw(i,j)%src_y(n1),k,n),n1=1,gw(i,j)%src_points)
         if ( gw(i,j)%dst_points > 0 ) then
-           if (debug_level>20) write(*,'(a,  90i13)')'--             dst_points: ', ((gw(i,j)%dst_x(n1), gw(i,j)%dst_y(n1)),n1=1,gw(i,j)%dst_points)
-           if (debug_level>20) write(*,'(a,90e)')'--             dst_weight: ', ((gw(i,j)%dst_weight(n1)),n1=1,gw(i,j)%dst_points)
-           write(*,'(a,90e)')    '--             dst_values: ', ( fdat_dst(gw(i,j)%dst_x(n1),gw(i,j)%dst_y(n1),k,n),n1=1,gw(i,j)%dst_points)
+           if (debug_level>20) write(*,'(a,  90i13)')'--             dst_points: ', (gw(i,j)%dst_x(n1), gw(i,j)%dst_y(n1),n1=1,gw(i,j)%dst_points)
+           if (debug_level>20) write(*,'(a,90e15.7)')'--             dst_weight: ', ((gw(i,j)%dst_weight(n1)),n1=1,gw(i,j)%dst_points)
+           write(*,'(a,90e15.7)')    '--             dst_values: ', ( fdat_dst(gw(i,j)%dst_x(n1),gw(i,j)%dst_y(n1),k,n),n1=1,gw(i,j)%dst_points)
         else
            write(*,'(a)')     '--             no dst point'
         endif
-        write(*,'(a,e)')    '--          remaped value: ', fdat_out(i,j,k,n)
+        write(*,'(a,e15.7)')    '--          remaped value: ', fdat_out(i,j,k,n)
      endif
 
   enddo; enddo; enddo; enddo
@@ -937,15 +937,15 @@
      !     (j == int(jxo/4) .or. j == int(jxo/2) .or. j == jxo-1) .and. k==1 .and. n==1 ) then
      if ( i == int(ixo/2) .and.j == int(jxo/2) .and. k==1 .and. n==1 ) then
         write(*,'(a,   5i10)')'--combine_grids_for_merge: ',i,j, gw(i,j)%src_points, gw(i,j)%dst_points, ncount
-        write(*,'(a,  90i10)')'--             src_points: ', ((gw(i,j)%src_x(n1), gw(i,j)%src_y(n1)),n1=1,gw(i,j)%src_points)
-        write(*,'(a,90f)')    '--             src_values: ', ( fdat_src(gw(i,j)%src_x(n1),gw(i,j)%src_y(n1),k,n),n1=1,gw(i,j)%src_points)
+        write(*,'(a,  90i10)')'--             src_points: ', (gw(i,j)%src_x(n1), gw(i,j)%src_y(n1),n1=1,gw(i,j)%src_points)
+        write(*,'(a,90f15.7)')    '--             src_values: ', ( fdat_src(gw(i,j)%src_x(n1),gw(i,j)%src_y(n1),k,n),n1=1,gw(i,j)%src_points)
         if ( gw(i,j)%dst_points > 0 ) then
-           write(*,'(a,  90i10)')'--             dst_points: ', ((gw(i,j)%dst_x(n1), gw(i,j)%dst_y(n1)),n1=1,gw(i,j)%dst_points)
-           write(*,'(a,  e)')    '--             dst_values: ', ( fdat_dst(gw(i,j)%dst_x(n1),gw(i,j)%dst_y(n1),k,n),n1=1,gw(i,j)%dst_points)
+           write(*,'(a,  90i10)')'--             dst_points: ', (gw(i,j)%dst_x(n1), gw(i,j)%dst_y(n1),n1=1,gw(i,j)%dst_points)
+           write(*,'(a,e15.7)')    '--             dst_values: ', ( fdat_dst(gw(i,j)%dst_x(n1),gw(i,j)%dst_y(n1),k,n),n1=1,gw(i,j)%dst_points)
         else
            write(*,'(a)')     '--             no dst point'
         endif
-        write(*,'(a,  f)')    '--          remaped value: ', fdat_out(i,j,k,n)
+        write(*,'(a,f15.7)')    '--          remaped value: ', fdat_out(i,j,k,n)
      endif
 
   enddo; enddo; enddo; enddo

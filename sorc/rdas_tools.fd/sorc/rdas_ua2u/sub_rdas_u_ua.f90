@@ -75,7 +75,7 @@
      endif
      iz=dims(3)
      write(*,*),'dims: ',dims(1:4)
-     write(*,'(a,i,a,i,a,i,a,i,a,i)')'u dimensions: ',ix,'=',dims(1),':',iy+1,'=',dims(2),':',iz
+     write(*,'(a,i12,a,i12,a,i12,a,i12,a,i12)')'u dimensions: ',ix,'=',dims(1),':',iy+1,'=',dims(2),':',iz
 
      !---get u/v
      allocate(dat41(ix, iy+1, iz,1), dat42(ix+1, iy, iz,1))
@@ -117,7 +117,7 @@
         stop 1
      endif
      iz=dims(3)
-     write(*,'(a,i,a,i,a,i,a,i,a,i)')'u dimensions: ',ix,'=',dims(1),':',iy,'=',dims(2),':',iz
+     write(*,'(a,i12,a,i12,a,i12,a,i12,a,i12)')'u dimensions: ',ix,'=',dims(1),':',iy,'=',dims(2),':',iz
 
      !---get background ua/va and analysis ua_anl/va_anl, then form the A-grid increment
      allocate(dat41(ix, iy, iz, 1), dat42(ix, iy, iz, 1))
@@ -176,7 +176,7 @@
         stop 1
      endif
      iz=dims(3)
-     write(*,'(a,i,a,i,a,i,a,i,a,i)')'u dimensions: ',ix,'=',dims(1),':',iy,'=',dims(2),':',iz
+     write(*,'(a,i12,a,i12,a,i12,a,i12,a,i12)')'u dimensions: ',ix,'=',dims(1),':',iy,'=',dims(2),':',iz
 
      !---get ua/va
      allocate(dat41(ix, iy, iz, 1), dat42(ix, iy, iz, 1))

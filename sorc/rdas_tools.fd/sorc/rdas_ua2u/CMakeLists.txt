@@ -41,6 +41,11 @@ add_executable(rdas_ua2u.x
   rdas_ua2u_driver.f90
 )
 
+# gfortran truncates free-form lines at 132 characters by default
+if(CMAKE_Fortran_COMPILER_ID MATCHES "GNU")
+  target_compile_options(rdas_ua2u.x PRIVATE -ffree-line-length-none)
+endif()
+
 # --- Include paths ---
 target_include_directories(rdas_ua2u.x PRIVATE
   ${NetCDF_INCLUDE_DIR}
