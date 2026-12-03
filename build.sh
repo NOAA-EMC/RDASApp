@@ -330,6 +330,9 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Read the ensemble on its native geometry and convert it online to the inner-loop geometry (oops PR3346)
   cp ../sorc/_workaround_/oops/EnsembleCovariance.h ../sorc/oops/src/oops/base/.
 
+  # Intel ifx preprocessing flag for MPAS macros (MPAS-Model f18ccf09)
+  cp ../sorc/_workaround_/mpas/MPAS_Functions.cmake ../sorc/mpas/cmake/Functions/.
+
 fi
 
 # Build RDAS-specific tools (e.g. rdas_ua2u.x)
