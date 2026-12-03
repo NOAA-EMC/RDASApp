@@ -159,6 +159,12 @@ BUILD_DIR=${BUILD_DIR:-$dir_root/build}
 if [[ $CLEAN_BUILD == 'YES' ]]; then
   [[ -d ${BUILD_DIR} ]] && rm -rf ${BUILD_DIR}
 elif [[ -d ${BUILD_DIR} ]]; then
+  # Fail early if the prompt below cannot be seen or answered (e.g. output redirected or batch job)
+  if [[ ! -t 0 || ! -t 2 ]]; then
+    printf "Build directory (%s) already exists and the script cannot prompt (no terminal).\n" "${BUILD_DIR}" >&2
+    printf "Use -f to remove it, delete it manually, or re-run without redirecting output.\n" >&2
+    exit 1
+  fi
   printf "Build directory (${BUILD_DIR}) already exists\n"
   printf "Please choose what to do:\n\n"
   printf "[r]emove the existing directory\n"
@@ -168,7 +174,7 @@ elif [[ -d ${BUILD_DIR} ]]; then
   case ${choice} in
     [Rr]* ) rm -rf ${BUILD_DIR} ;;
     [Cc]* ) ;;
-        * ) exit ;;
+        * ) exit 1 ;;
   esac
 fi
 mkdir -p ${BUILD_DIR} && cd ${BUILD_DIR}
