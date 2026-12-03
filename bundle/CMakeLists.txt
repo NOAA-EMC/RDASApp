@@ -104,10 +104,6 @@ if(BUILD_RDASBUNDLE)
   endif()
 
   if(FV3_DYCORE)
-    # FMS and FV3 dynamical core
-    include(../sorc/fv3-interface.cmake)
-    ecbuild_bundle( PROJECT fv3 SOURCE "../sorc/fv3" )
-
     # fv3-jedi and associated repositories
     ecbuild_bundle( PROJECT femps SOURCE "../sorc/femps" )
     ecbuild_bundle( PROJECT fv3-jedi-lm SOURCE "../sorc/fv3-jedi-lm" )
