@@ -13,11 +13,6 @@
 	url = https://github.com/jcsda/femps
 	branch = develop
 	ignore = all
-[submodule "sorc/fv3"]
-	path = sorc/fv3
-	url = https://github.com/jcsda/GFDL_atmos_cubed_sphere
-	branch = release-stable
-	ignore = all
 [submodule "sorc/fv3-jedi"]
 	path = sorc/fv3-jedi
 	url = https://github.com/jcsda/fv3-jedi
