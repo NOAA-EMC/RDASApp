@@ -103,6 +103,9 @@ prepend_path("PATH", pathJoin(venv, "bin"))
 setenv("VIRTUAL_ENV", venv)
 setenv("PYTHONNOUSERSITE", "1")
 
+-- Workaround for linking in-bundle atlas: point ld to cray-mpich 8.1.29 libmpifort_intel instead of the default 8.1.19
+append_path("LD_LIBRARY_PATH", "/opt/cray/pe/mpich/8.1.29/ofi/intel/2022.1/lib")
+
 setenv("CC","cc")
 setenv("CXX","CC")
 setenv("FC","ifort")
