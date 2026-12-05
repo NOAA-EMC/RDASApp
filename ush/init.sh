@@ -15,7 +15,7 @@ case ${MACHINE_ID} in
     RDAS_DATA=/scratch4/BMC/rtrr/RDAS_DATA
     ;;
   orion|hercules)
-    RDAS_DATA=/work/noaa/zrtrr/RDAS_DATA
+    RDAS_DATA=/work3/noaa/zrtrr/RDAS_DATA
     ;;
   derecho)
     RDAS_DATA=/glade/work/geguo/RDAS_DATA
