@@ -65,6 +65,7 @@ load("json/3.11.3")
 --load("crtm/v2.4_jedi")
 load("prod_util/2.0.14")
 load("grib-util/1.4.0")
+load("qhull/2020.2")
 
 load("py-numpy/1.26.4")
 load("bufr/12.1.0")
@@ -101,6 +102,9 @@ local venv = "/lfs/h2/emc/da/noscrub/samuel.degelia/rdas-mpl-311"
 prepend_path("PATH", pathJoin(venv, "bin"))
 setenv("VIRTUAL_ENV", venv)
 setenv("PYTHONNOUSERSITE", "1")
+
+-- Workaround for linking in-bundle atlas: point ld to cray-mpich 8.1.29 libmpifort_intel instead of the default 8.1.19
+append_path("LD_LIBRARY_PATH", "/opt/cray/pe/mpich/8.1.29/ofi/intel/2022.1/lib")
 
 setenv("CC","cc")
 setenv("CXX","CC")

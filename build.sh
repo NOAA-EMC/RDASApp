@@ -159,6 +159,12 @@ BUILD_DIR=${BUILD_DIR:-$dir_root/build}
 if [[ $CLEAN_BUILD == 'YES' ]]; then
   [[ -d ${BUILD_DIR} ]] && rm -rf ${BUILD_DIR}
 elif [[ -d ${BUILD_DIR} ]]; then
+  # Fail early if the prompt below cannot be seen or answered (e.g. output redirected or batch job)
+  if [[ ! -t 0 || ! -t 2 ]]; then
+    printf "Build directory (%s) already exists and the script cannot prompt (no terminal).\n" "${BUILD_DIR}" >&2
+    printf "Use -f to remove it, delete it manually, or re-run without redirecting output.\n" >&2
+    exit 1
+  fi
   printf "Build directory (${BUILD_DIR}) already exists\n"
   printf "Please choose what to do:\n\n"
   printf "[r]emove the existing directory\n"
@@ -168,7 +174,7 @@ elif [[ -d ${BUILD_DIR} ]]; then
   case ${choice} in
     [Rr]* ) rm -rf ${BUILD_DIR} ;;
     [Cc]* ) ;;
-        * ) exit ;;
+        * ) exit 1 ;;
   esac
 fi
 mkdir -p ${BUILD_DIR} && cd ${BUILD_DIR}
@@ -279,16 +285,17 @@ if [[ $BUILD_RRFS_TEST == 'YES' ]]; then
     fi
   done
 
-  # NA 3 km full-analysis ctest (rrfs-test-na3km)
+  # NA 3 km full-analysis ctests (rrfs-test-na3km)
   cd $dir_root/rrfs-test-na3km/testinput
-  ctest_yaml=rrfs_fv3jedi_na3km_2024052701_analysis.yaml
   cp $dir_root/parm/jcb-rdas/test/ci/run_jcb_ctest.py .
-  cp $dir_root/parm/jcb-rdas/test/ci/jcb-$ctest_yaml .
-  python run_jcb_ctest.py 2024052701 jcb-$ctest_yaml $ctest_yaml
-  if [[ $? != 0 ]]; then
-    echo "Failed: python run_jcb_ctest.py 2024052701 jcb-${ctest_yaml} ${ctest_yaml}"
-    exit 9
-  fi
+  for ctest_yaml in rrfs_fv3jedi_na3km_2024052701_analysis.yaml rrfs_fv3jedi_na3km_2024052701_getkf.yaml; do
+    cp $dir_root/parm/jcb-rdas/test/ci/jcb-$ctest_yaml .
+    python run_jcb_ctest.py 2024052701 jcb-$ctest_yaml $ctest_yaml
+    if [[ $? != 0 ]]; then
+      echo "Failed: python run_jcb_ctest.py 2024052701 jcb-${ctest_yaml} ${ctest_yaml}"
+      exit 9
+    fi
+  done
   cd ${BUILD_DIR}
 
   # Link in test data for experiments: MPAS-JEDI
