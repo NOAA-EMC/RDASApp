@@ -352,6 +352,9 @@ observations:
 - atms_n21
 - iasi_metop-b
 - iasi_metop-c
+- mhs_n19
+- mhs_metop-b
+- mhs_metop-c
 
 # Radar
 #- mrms_refl
