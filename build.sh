@@ -336,6 +336,10 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Read the ensemble on its native geometry and convert it online to the inner-loop geometry (oops PR3346)
   cp ../sorc/_workaround_/oops/EnsembleCovariance.h ../sorc/oops/src/oops/base/.
 
+  # GetValues: skip MPI communication and interpolator setup for rank pairs sharing no obs
+  # (oops 504a70c8 + 3b65bfd8 only; remove once oops 230d34ae / PR3406 is in the submodule)
+  cp ../sorc/_workaround_/oops/GetValues.h ../sorc/oops/src/oops/base/.
+
 fi
 
 # Build RDAS-specific tools (e.g. rdas_ua2u.x)
