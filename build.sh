@@ -152,7 +152,10 @@ fi
 #clt from GDASapp
 # TODO: Remove LD_LIBRARY_PATH line as soon as permanent solution is available
  if [[ $BUILD_TARGET == 'wcoss2' ]]; then
-     export LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/opt/cray/pe/mpich/8.1.19/ofi/intel/19.0/lib"
+     # Remove MPI 8.1.19 paths inherited from the workflow build so the
+     # RDASApp module's MPI 8.1.29 libraries take precedence.
+     export LD_LIBRARY_PATH=$(printf '%s\n' "$LD_LIBRARY_PATH" | tr ':' '\n' |
+       grep -v '^/opt/cray/pe/mpich/8\.1\.19/' | paste -sd ':' -)
  fi
 
 BUILD_DIR=${BUILD_DIR:-$dir_root/build}
