@@ -264,7 +264,7 @@ increment_variables: [eastward_wind,northward_wind,air_temperature,air_pressure_
 vl_fraction_of_retained_variance: 0.750
 vl_lengthscale: 2.1
 vl_lengthscale_units: logp
-inflation_rtps: 0.85
+inflation_rtps: 1.1
 inflation_rtpp: 0.0
 inflation_mult: 1.0
 
