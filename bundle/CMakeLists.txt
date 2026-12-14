@@ -34,6 +34,9 @@ set( ENABLE_MPI ON CACHE BOOL "Compile with MPI" )
 # Handle user options.
 option(BUILD_RDASBUNDLE "Build RDAS Bundle" ON)
 
+# Build and install only the executables RDAS uses (see BUILD_ALL_EXECUTABLES)
+include(../sorc/rdas_executables.cmake)
+
 # Initialize bundle
 # -----------------
 ecbuild_bundle_initialize()
@@ -143,6 +146,8 @@ if(BUILD_RDASBUNDLE)
   endif()
 
 endif(BUILD_RDASBUNDLE)
+
+rdas_trim_executables()
 
 # Finalize bundle
 # ---------------
