@@ -45,6 +45,8 @@ usage() {
   echo "  -w  compile with workaround codes      DEFAULT: YES"
   echo "  -r  compile rdas tools (ua2u)          DEFAULT: (fv3:YES; mpas:NO)"
   echo "  -i  build i-jedi (and mist)            DEFAULT: NO"
+  echo "  -a  run make on a compute node, charged"
+  echo "      to this account (Ursa, WCOSS2)     DEFAULT: <none> (login node)"
   echo "  -h  display this message and quit"
   echo
   exit 1
@@ -69,8 +71,9 @@ BUFRQUERY_OPT=""
 BUILD_JCB="YES"
 BUILD_WORKAROUND="YES"
 BUILD_IJEDI="NO"
+BUILD_ACCOUNT=""
 
-while getopts "p:c:m:j:t:b:r:w:i:hvfsxd" opt; do
+while getopts "p:c:m:j:t:b:r:w:i:a:hvfsxd" opt; do
   case $opt in
     p)
       INSTALL_PREFIX=$OPTARG
@@ -101,6 +104,9 @@ while getopts "p:c:m:j:t:b:r:w:i:hvfsxd" opt; do
       ;;
     i)
       BUILD_IJEDI=$OPTARG
+      ;;
+    a)
+      BUILD_ACCOUNT=$OPTARG
       ;;
     v)
       BUILD_VERBOSE=YES
@@ -140,6 +146,19 @@ case ${BUILD_TARGET} in
     exit
     ;;
 esac
+
+# Compute-node builds are only set up for some machines; build on the login node elsewhere
+if [[ -n $BUILD_ACCOUNT ]]; then
+  case ${BUILD_TARGET} in
+    ursa | wcoss2 )
+      BUILD_JOBS=${BUILD_JOBS:-64}
+      ;;
+    * )
+      echo "WARNING: compute-node builds (-a) are not set up for $BUILD_TARGET; building on the login node"
+      BUILD_ACCOUNT=""
+      ;;
+  esac
+fi
 
 # Set default number of build jobs based on machine
 if [[ $BUILD_TARGET == 'orion' ]]; then # lower due to memory limit on login nodes
@@ -392,7 +411,13 @@ set +x
 # Build
 echo "Building ..."
 set -x
-if [[ $BUILD_JCSDA == 'YES' ]]; then
+if [[ -n $BUILD_ACCOUNT ]]; then
+  if [[ $BUILD_JCSDA == 'YES' ]]; then
+    $dir_root/ush/build_on_compute.sh ${BUILD_DIR} ${BUILD_ACCOUNT} ${BUILD_JOBS} ${BUILD_VERBOSE}
+  else
+    $dir_root/ush/build_on_compute.sh ${BUILD_DIR} ${BUILD_ACCOUNT} ${BUILD_JOBS} ${BUILD_VERBOSE} $builddirs
+  fi
+elif [[ $BUILD_JCSDA == 'YES' ]]; then
   make -j $BUILD_JOBS VERBOSE=$BUILD_VERBOSE
 else
   for b in $builddirs; do
