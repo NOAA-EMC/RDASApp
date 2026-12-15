@@ -81,7 +81,7 @@ local ensemble DA:
     lengthscale: 0.50
     lengthscale units: logp
   inflation:
-    rtps: 0.95
+    rtps: 1.1
 
 observations:
      observers:
