@@ -3,7 +3,7 @@
 #!-------------------------------------------------------------------------
 
 # Full-capability analyses on the RRFS NA 3 km domain (2024-05-27 01Z): hybrid 3DEnVar and GETKF.
-# Added only on wcoss2 and ursa, where ush/init.sh links the staged case data to
+# Added only on wcoss2, ursa and gaeac7, where ush/init.sh links the staged case data to
 # fix/.agent_na3km. build.sh renders the yamls into testinput/ with JCB.
 
 set(na3km_cases
@@ -14,8 +14,8 @@ if(NOT FV3_DYCORE)
   message(STATUS "rrfs-test-na3km: needs FV3_DYCORE, skipping")
   return()
 endif()
-if(NOT "${MACHINE_ID}" MATCHES "^(ursa|wcoss2)$")
-  message(STATUS "rrfs-test-na3km: only supported on wcoss2 and ursa (MACHINE_ID=${MACHINE_ID}), skipping")
+if(NOT "${MACHINE_ID}" MATCHES "^(ursa|wcoss2|gaeac7)$")
+  message(STATUS "rrfs-test-na3km: only supported on wcoss2, ursa and gaeac7 (MACHINE_ID=${MACHINE_ID}), skipping")
   return()
 endif()
 set(rdasapp_dir "${CMAKE_SOURCE_DIR}/..")
@@ -117,7 +117,9 @@ foreach(case ${na3km_cases})
     list(JOIN wcoss2_env " " wcoss2_env)
     set_property(TEST ${case} APPEND PROPERTY ENVIRONMENT "CTEST_PBS_ENV=${wcoss2_env}")
   else()
-    set(MPI_ARGS "${RESTORE_MPI_ARGS} --time=${na3km_walltime} --exclusive --mem=0 --ntasks-per-node=${na3km_ppn}")
+    # Give srun the node count too; without it Slurm asks for up to ntasks nodes, above Gaea's 512-node limit
+    math(EXPR na3km_nodes "(${na3km_ntasks} + ${na3km_ppn} - 1) / ${na3km_ppn}")
+    set(MPI_ARGS "${RESTORE_MPI_ARGS} --time=${na3km_walltime} --exclusive --mem=0 --nodes=${na3km_nodes} --ntasks-per-node=${na3km_ppn}")
     ecbuild_add_test( TARGET  ${case}
                       MPI     ${na3km_ntasks}
                       WORKING_DIRECTORY ${casedir}
