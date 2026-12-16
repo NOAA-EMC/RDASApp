@@ -19,6 +19,7 @@ if(NOT "${MACHINE_ID}" MATCHES "^(ursa|wcoss2|gaeac7)$")
   return()
 endif()
 set(rdasapp_dir "${CMAKE_SOURCE_DIR}/..")
+include(${rdasapp_dir}/rrfs-test/funcs.cmake)
 set(na3km_data "${rdasapp_dir}/fix/expr_data/fv3_2024052701_na3km")
 if(NOT EXISTS "${na3km_data}/bkg")
   message(WARNING "rrfs-test-na3km: case data not found at ${na3km_data}, skipping")
@@ -76,6 +77,7 @@ foreach(case ${na3km_cases})
 
   # The yaml is rendered by build.sh with JCB
   file(COPY ${test_dir}/testinput/${case}.yaml DESTINATION ${casedir})
+  add_jcb_rerender(${casedir} ${case} ${test_dir}/testinput)
 
   if("${MACHINE_ID}" STREQUAL "wcoss2")
     configure_file(${rdasapp_dir}/rrfs-test/ush/wrapper_ctest_pbs.sh ${CMAKE_CURRENT_BINARY_DIR}/wrapper_ctest_pbs.sh COPYONLY)
