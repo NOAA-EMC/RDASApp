@@ -63,9 +63,12 @@ EOF
     ;;
 esac
 
-# The job inherits the login-node environment (modules loaded by build.sh) through the export flag above
+# The job inherits the login-node environment through the export flag above, but the batch shell's
+# startup files can load or swap modules (e.g. a default intel or rocoto), so reload the RDAS stack
 cat >> ${jobfile} << EOF
-set -eux
+set -e
+source ${ushdir}/load_rdas.sh   # Lmod scripts are not set -u clean
+set -ux
 cd ${build_dir}
 if [[ -z "${make_dirs}" ]]; then
   make -j ${jobs} VERBOSE=${verbose}
