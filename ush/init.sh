@@ -54,6 +54,9 @@ case ${MACHINE_ID} in
   wcoss2)
     NA3KM_DATA=/lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data
     ;;
+  gaeac7)
+    NA3KM_DATA=/gpfs/f7/wrfruc/world-shared/sdegelia/rrfs-test-na3km_data
+    ;;
 esac
 if [[ -n "${NA3KM_DATA:-}" ]]; then
   ln -snf ${NA3KM_DATA} ${basedir}/fix/.agent_na3km
