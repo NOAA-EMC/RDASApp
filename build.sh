@@ -344,23 +344,12 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
 
   # Workaround for updating surface and delp states after outerloops (fv3-jedi PR1511)
   cp ../sorc/_workaround_/fv3-jedi/fv3jedi_state_mod.F90    ../sorc/fv3-jedi/src/fv3jedi/State/.
-  cp ../sorc/_workaround_/fv3-jedi/FieldsMetadataDefault.h  ../sorc/fv3-jedi/src/fv3jedi/FieldMetadata/.
 
   # Workaround for adding new variables when writing into existing restart files (no PR yet)
   cp ../sorc/_workaround_/fv3-jedi/fv3jedi_io_fms2_mod.f90  ../sorc/fv3-jedi/src/fv3jedi/IO/FV3Restart/.
 
   # Workaround for ObsErrorFactorPressureCheck.cc and At2M (no PR yet)
   cp ../sorc/_workaround_/ufo/ObsErrorFactorPressureCheck.cc ../sorc/ufo/src/ufo/filters/obsfunctions/.
-
-  # Publish the scaled 10 m wind under the surface-wind name required by CRTM (no PR yet).
-  cp ../sorc/_workaround_/vader/WindSpeedAt10m_B.cc ../sorc/vader/src/vader/betaNames_CRTMRecipes/.
-
-  # Read the ensemble on its native geometry and convert it online to the inner-loop geometry (oops PR3346)
-  cp ../sorc/_workaround_/oops/EnsembleCovariance.h ../sorc/oops/src/oops/base/.
-
-  # GetValues: skip MPI communication and interpolator setup for rank pairs sharing no obs
-  # (oops 504a70c8 + 3b65bfd8 only; remove once oops 230d34ae / PR3406 is in the submodule)
-  cp ../sorc/_workaround_/oops/GetValues.h ../sorc/oops/src/oops/base/.
 
 fi
 
