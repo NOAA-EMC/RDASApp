@@ -1,10 +1,11 @@
 #!/bin/bash
-# Rerender a ctest yaml from the jcb-<case>.yaml next to it, for experiments in a ctest run directory.
-# Usage: edit jcb-<case>.yaml in rundir-<case>, then run ./rerender_yaml.sh from that directory.
-# The previous <case>.yaml is kept as <case>.yaml.bak. Reconfiguring the build overwrites both files.
+# Rerender a ctest yaml from a JCB config, for experiments in a ctest run directory.
+# Usage: ./rerender_yaml.sh [jcb-<case>.yaml]   (default: the jcb-*.yaml in the current directory)
+# Writes <case>.yaml to the current directory and keeps the previous one as <case>.yaml.bak.
+# Reconfiguring the build overwrites the jcb config and yaml in the ctest run directories.
 
 if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
-  sed -n '2,4p' "$(readlink -f "${BASH_SOURCE[0]}")"
+  sed -n '2,5p' "${BASH_SOURCE[0]}"
   exit 0
 fi
 
@@ -12,21 +13,54 @@ fi
 ushdir="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
 RDASApp="$(cd "${ushdir}/../.." && pwd)"
 
-# The case comes from the run directory name and the cycle from the case name
-case_name="$(basename "${PWD}")"
-case_name="${case_name#rundir-}"
-cycle="$(sed -nE 's/.*_([0-9]{10})(_.*)?$/\1/p' <<< "${case_name}")"
-jcb_config="jcb-${case_name}.yaml"
-ctest_yaml="${case_name}.yaml"
-
-if [[ -z "${cycle}" ]]; then
-  echo "Could not find a YYYYMMDDHH cycle in '${case_name}'; run this from a rundir-<case> directory" >&2
-  exit 1
+# Use the given jcb config, else jcb-<case>.yaml for this rundir-<case>, else the only jcb-*.yaml here
+rundir_case="$(basename "${PWD}")"
+rundir_case="${rundir_case#rundir-}"
+if [[ -n "${1:-}" ]]; then
+  jcb_config="$1"
+elif [[ -f "jcb-${rundir_case}.yaml" ]]; then
+  jcb_config="jcb-${rundir_case}.yaml"
+else
+  shopt -s nullglob
+  jcb_configs=( jcb-*.yaml )
+  shopt -u nullglob
+  if [[ ${#jcb_configs[@]} -ne 1 ]]; then
+    echo "Found ${#jcb_configs[@]} jcb-*.yaml files in ${PWD}; pass the jcb config to use" >&2
+    exit 1
+  fi
+  jcb_config="${jcb_configs[0]}"
 fi
 if [[ ! -f "${jcb_config}" ]]; then
-  echo "${jcb_config} not found in ${PWD}; this ctest may not be rendered with JCB" >&2
+  echo "${jcb_config} not found" >&2
   exit 1
 fi
+
+# The yaml is named after the jcb config and the cycle comes from the case name
+case_name="$(basename "${jcb_config}" .yaml)"
+if [[ "${case_name}" != jcb-* ]]; then
+  echo "The jcb config name must start with jcb- (e.g. jcb-<case>.yaml)" >&2
+  exit 1
+fi
+case_name="${case_name#jcb-}"
+ctest_yaml="${case_name}.yaml"
+cycle="$(sed -nE 's/.*_([0-9]{10})(_.*)?$/\1/p' <<< "${case_name}")"
+if [[ -z "${cycle}" ]]; then
+  cycle="$(sed -nE 's/.*_([0-9]{10})(_.*)?$/\1/p' <<< "${rundir_case}")"
+fi
+if [[ -z "${cycle}" ]]; then
+  echo "Could not find a YYYYMMDDHH cycle in '${case_name}' or '${rundir_case}'" >&2
+  exit 1
+fi
+
+# The mesonet use lists named in the jcb config are read from the current directory
+for key in mesonet_gsd_sfcobs_uselist mesonet_gsd_sfcobs_provider; do
+  uselist="$(sed -nE "s/^${key}:[[:space:]]*([^[:space:]#]+).*/\1/p" "${jcb_config}")"
+  if [[ -n "${uselist}" && ! -e "${uselist}" ]]; then
+    echo "${uselist} (${key} in ${jcb_config}) not found in ${PWD}" >&2
+    echo "Link it from ${RDASApp}/rrfs-test/testinput/${uselist}" >&2
+    exit 1
+  fi
+done
 
 export PYTHONPATH="${PYTHONPATH:+${PYTHONPATH}:}${RDASApp}/sorc/jcb/src:${RDASApp}/sorc/wxflow/src"
 
@@ -45,6 +79,9 @@ if [[ -f "${ctest_yaml}" ]]; then
 fi
 
 if ! python3 "${RDASApp}/parm/jcb-rdas/test/ci/run_jcb_ctest.py" "${cycle}" "${jcb_config}" "${ctest_yaml}"; then
-  echo "Failed to render ${jcb_config}; the previous yaml is in ${ctest_yaml}.bak" >&2
+  echo "Failed to render ${jcb_config}" >&2
+  if [[ -f "${ctest_yaml}.bak" ]]; then
+    echo "The previous yaml is in ${ctest_yaml}.bak" >&2
+  fi
   exit 1
 fi
