@@ -46,8 +46,8 @@ cost function:
       - vfrac
       - soilt
       - soilm
-      - eastward_wind_at_surface
-      - northward_wind_at_surface
+      - eastward_wind_at_surface_adjacent_layer
+      - northward_wind_at_surface_adjacent_layer
       - air_pressure_at_surface
     field io names: &io_names
       eastward_wind: ua
@@ -62,8 +62,8 @@ cost function:
       skin_temperature_at_surface: tsfc
       soilt: tslb
       soilm: smois
-      eastward_wind_at_surface: u_srf
-      northward_wind_at_surface: v_srf
+      eastward_wind_at_surface_adjacent_layer: u_srf
+      northward_wind_at_surface_adjacent_layer: v_srf
   background error:
     covariance model: ensemble
     members from template:

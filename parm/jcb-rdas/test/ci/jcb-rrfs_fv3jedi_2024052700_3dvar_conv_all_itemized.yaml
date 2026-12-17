@@ -131,7 +131,7 @@ state_variables:
 - cloud_liquid_water
 - ozone_mass_mixing_ratio
 - geopotential_at_surface
-- ratio_of_wind_at_surface_adjacent_layer_to_wind_at_10m
+- ratio_of_wind_at_10m_to_wind_at_surface_adjacent_layer
 - slmsk
 - sheleg
 - skin_temperature_at_surface
@@ -150,8 +150,8 @@ state_variables:
 - upward_air_velocity
 - air_temperature_at_2m
 - water_vapor_mixing_ratio_wrt_moist_air_at_2m
-- eastward_wind_at_surface
-- northward_wind_at_surface
+- eastward_wind_at_surface_adjacent_layer
+- northward_wind_at_surface_adjacent_layer
 
 eastward_wind: ua
 northward_wind: va

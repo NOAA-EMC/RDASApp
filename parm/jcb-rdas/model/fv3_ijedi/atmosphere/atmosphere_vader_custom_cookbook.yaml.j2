@@ -88,12 +88,10 @@
           - WaterAreaFraction_B
           water_vapor_mixing_ratio_wrt_dry_air:
           - WaterVaporMixingRatioWrtDryAir_C
-          #wind_speed_at_10m:
-          #- WindSpeedAt10m_B
-          wind_speed_at_surface:
+          wind_speed_at_10m:
           - WindSpeedAt10m_B
-          #wind_to_direction_at_surface:
-          #- WindToDirectionAtSurface_A
+          #wind_to_direction_at_10m:
+          #- WindToDirectionAt10m_A
         hydrometeor effective radii method: gsi
         mask over: land
         input variables: {{state_variables}}
@@ -132,5 +130,5 @@
         - volume_fraction_of_condensed_water_in_soil
         - water_area_fraction
         - water_vapor_mixing_ratio_wrt_dry_air
-        - wind_from_direction_at_surface
-        - wind_speed_at_surface
+        - wind_to_direction_at_10m
+        - wind_speed_at_10m
