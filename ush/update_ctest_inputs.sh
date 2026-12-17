@@ -123,7 +123,7 @@ if [[ $DYCORE == "FV3JEDI" || $DYCORE == "BOTH" ]]; then
       cp ${src_yaml}/${case}.yaml ${casedir}
       if [[ -f ${src_yaml}/jcb-${case}.yaml ]]; then
          cp ${src_yaml}/jcb-${case}.yaml ${casedir}
-         ln -snf ${RDASApp}/rrfs-test/ush/rerender_ctest_yaml.sh ${casedir}/rerender_yaml.sh
+         ln -snf ${RDASApp}/rrfs-test/ush/rerender_yaml.sh ${casedir}/rerender_yaml.sh
          ln -snf ${src_yaml}/gsd_sfcobs_uselist.txt ${casedir}/gsd_sfcobs_uselist.txt
          ln -snf ${src_yaml}/gsd_sfcobs_provider.txt ${casedir}/gsd_sfcobs_provider.txt
       fi
@@ -156,7 +156,7 @@ if [[ $DYCORE == "MPASJEDI" || $DYCORE == "BOTH" ]]; then
       cp ${src_yaml}/${case}.yaml ${casedir}
       if [[ -f ${src_yaml}/jcb-${case}.yaml ]]; then
          cp ${src_yaml}/jcb-${case}.yaml ${casedir}
-         ln -snf ${RDASApp}/rrfs-test/ush/rerender_ctest_yaml.sh ${casedir}/rerender_yaml.sh
+         ln -snf ${RDASApp}/rrfs-test/ush/rerender_yaml.sh ${casedir}/rerender_yaml.sh
          ln -snf ${src_yaml}/gsd_sfcobs_uselist.txt ${casedir}/gsd_sfcobs_uselist.txt
          ln -snf ${src_yaml}/gsd_sfcobs_provider.txt ${casedir}/gsd_sfcobs_provider.txt
       fi

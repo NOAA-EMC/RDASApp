@@ -59,7 +59,7 @@ endfunction()
 function(add_jcb_rerender casedir case src_yaml)
     if(EXISTS "${src_yaml}/jcb-${case}.yaml")
         file(COPY ${src_yaml}/jcb-${case}.yaml DESTINATION ${casedir})
-        file(CREATE_LINK ${CMAKE_CURRENT_FUNCTION_LIST_DIR}/ush/rerender_ctest_yaml.sh ${casedir}/rerender_yaml.sh SYMBOLIC)
+        file(CREATE_LINK ${CMAKE_CURRENT_FUNCTION_LIST_DIR}/ush/rerender_yaml.sh ${casedir}/rerender_yaml.sh SYMBOLIC)
         # The mesonet use lists are read by the renderer
         foreach(uselist gsd_sfcobs_uselist.txt gsd_sfcobs_provider.txt)
             if(EXISTS "${src_yaml}/${uselist}")
