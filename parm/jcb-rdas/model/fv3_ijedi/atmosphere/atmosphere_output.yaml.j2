@@ -1,5 +1,9 @@
 io:
   filetype: fv3 restart
+  regional restart: true
+  lustre stripe size: {{lustre_stripe_size | default(4194304)}}
+  default output precision: {{default_output_precision | default("32bit")}}
+  write into existing files: {{write_into_existing_files | default(false)}}
   datapath: ./
   prepend files with date: false
   filename_core: analysis_ijedi.fv_core.res.tile1.nc

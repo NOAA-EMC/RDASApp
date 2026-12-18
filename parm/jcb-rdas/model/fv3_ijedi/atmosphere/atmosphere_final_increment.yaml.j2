@@ -2,6 +2,9 @@ output:
   state component:
     io:
       filetype: fv3 restart
+      regional restart: true
+      lustre stripe size: {{lustre_stripe_size | default(4194304)}}
+      default output precision: {{default_output_precision | default("32bit")}}
       datapath: ./
       prepend files with date: false
       filename_core: inc_ijedi.fv_core.res.tile1.nc
