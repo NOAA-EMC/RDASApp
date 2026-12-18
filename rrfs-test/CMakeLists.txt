@@ -29,8 +29,7 @@ add_to_dictionary(rrfs_fv3jedi_tests "rrfs_fv3jedi_2024052700_3dvar_conv_all_com
 # Dictionary value is the ijedi.x app name (e.g. "var", "letkf")
 set(rrfs_ijedi_tests)
 add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_3dvar"          "var")
-add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_getkf_observer" "letkf")
-add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_getkf_solver"   "letkf")
+add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_getkf"          "letkf")
 
 # MPAS-JEDI tests
 set(rrfs_mpasjedi_tests)
@@ -164,8 +163,8 @@ if(FV3_DYCORE AND BUILD_IJEDI)
 
          get_from_dictionary(rrfs_ijedi_tests case app)
 
-	 # Match the fv3-jedi solver layout so the two can be compared like for like
-         if ("${case}" STREQUAL "rrfs_ijedi_2024052700_getkf_solver")
+	 # Match the fv3-jedi getkf layout so the two can be compared like for like
+         if ("${case}" STREQUAL "rrfs_ijedi_2024052700_getkf")
            set(MPI_ARGS "${MPI_ARGS} --ntasks-per-node=10")
          endif()
 
@@ -214,20 +213,11 @@ if(FV3_DYCORE AND BUILD_IJEDI)
          file(CREATE_LINK ${CMAKE_SOURCE_DIR}/rrfs-test/testoutput ${casedir}/testoutput SYMBOLIC)
          file(COPY ${src_yaml}/${case}.yaml DESTINATION ${casedir} )
          set(target_test ${case})
-	 if ("${target_test}" STREQUAL "rrfs_ijedi_2024052700_getkf_solver")
-           ecbuild_add_test( TARGET ${target_test}
-                        MPI      ${MPI_TASKS}
-			WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/rundir-${target_test}
-                        ARGS     ${ARGS_NAME}
-			TEST_DEPENDS "rrfs_ijedi_2024052700_getkf_observer"
-                        COMMAND  ${COMMAND_NAME} )
-	 else()
-           ecbuild_add_test( TARGET ${target_test}
-                        MPI      ${MPI_TASKS}
-	                WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/rundir-${target_test}
-                        ARGS     ${ARGS_NAME}
-                        COMMAND  ${COMMAND_NAME} )
-	 endif()
+         ecbuild_add_test( TARGET ${target_test}
+                      MPI      ${MPI_TASKS}
+                      WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/rundir-${target_test}
+                      ARGS     ${ARGS_NAME}
+                      COMMAND  ${COMMAND_NAME} )
          set_property(TEST ${target_test} PROPERTY ENVIRONMENT_MODIFICATION
                       "LD_LIBRARY_PATH=path_list_prepend:${CMAKE_SOURCE_DIR}/../build/lib64")
          set(MPI_ARGS ${RESTORE_MPI_ARGS})
