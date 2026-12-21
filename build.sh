@@ -350,6 +350,9 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Workaround for ObsErrorFactorPressureCheck.cc and At2M (no PR yet)
   cp ../sorc/_workaround_/ufo/ObsErrorFactorPressureCheck.cc ../sorc/ufo/src/ufo/filters/obsfunctions/.
 
+  # Workaround for field metadata of the vader GSI surface recipes (fv3-jedi PR1598)
+  cp ../sorc/_workaround_/fv3-jedi/FieldsMetadataDefault.h  ../sorc/fv3-jedi/src/fv3jedi/FieldMetadata/.
+
 fi
 
 # Build RDAS-specific tools (e.g. rdas_ua2u.x)
