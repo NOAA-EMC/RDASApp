@@ -7,6 +7,10 @@ cmake_minimum_required( VERSION 3.20 FATAL_ERROR )
 
 find_package(ecbuild 3.5 REQUIRED HINTS ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/../ecbuild)
 
+# Default build type. This must be set before project(): ecbuild overrides project() and
+# otherwise sets CMAKE_BUILD_TYPE to its own default, RelWithDebInfo (-O2).
+set( ECBUILD_DEFAULT_BUILD_TYPE Release )
+
 project(RDAS-bundle VERSION 1.0.0 LANGUAGES C CXX Fortran )
 
 include(GNUInstallDirs)
