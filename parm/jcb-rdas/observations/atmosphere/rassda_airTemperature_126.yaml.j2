@@ -23,15 +23,35 @@
 
   obs operator:
       name: VertInterp
-      vertical coordinate: air_pressure
-      observation vertical coordinate: pressure
+      # RASS reports virtual temperature in the IODA airTemperature field.
+      variable maps:
+      - name: airTemperature
+        alias: virtual_temperature
+      # PREPDATA derives pressure from reported height using a standard atmosphere.
+      vertical coordinate: height_above_mean_sea_level
+      observation vertical coordinate: height
       observation vertical coordinate group: MetaData
-      interpolation method: log-linear
+      interpolation method: linear
+      vertical coordinate backup: air_pressure
+      observation vertical coordinate backup: pressure
+      observation vertical coordinate group backup: MetaData
+      interpolation method backup: log-linear
       variables:
       - name: airTemperature
 
   linear obs operator:
     name: VertInterp
+    variable maps:
+    - name: airTemperature
+      alias: virtual_temperature
+    vertical coordinate: height_above_mean_sea_level
+    observation vertical coordinate: height
+    observation vertical coordinate group: MetaData
+    interpolation method: linear
+    vertical coordinate backup: air_pressure
+    observation vertical coordinate backup: pressure
+    observation vertical coordinate group backup: MetaData
+    interpolation method backup: log-linear
 
   obs error:
     covariance model: diagonal
