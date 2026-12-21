@@ -380,6 +380,13 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
     echo "Cloning private mist submodule (requires GitHub access to JCSDA-internal) ..."
     git -C $dir_root submodule update --init --checkout sorc/mist
   fi
+  # Copy workaround codes after mist is cloned (remove these as soon as PRs are merged)
+  if [[ $BUILD_WORKAROUND == 'YES' ]]; then
+    # Workaround for field metadata of the vader GSI surface recipes (mist PR TBD)
+    cp $dir_root/sorc/_workaround_/mist/FieldConventions.cc  $dir_root/sorc/mist/src/mist/utils/.
+    # Workaround for Increment print including halo points (i-jedi PR TBD)
+    cp $dir_root/sorc/_workaround_/i-jedi/Increment.cc  $dir_root/sorc/i-jedi/src/ijedi/Increment/.
+  fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else
   CMAKE_OPTS+=" -DBUILD_IJEDI=OFF"
