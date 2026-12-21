@@ -384,8 +384,6 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
   if [[ $BUILD_WORKAROUND == 'YES' ]]; then
     # Workaround for field metadata of the vader GSI surface recipes (mist PR TBD)
     cp $dir_root/sorc/_workaround_/mist/FieldConventions.cc  $dir_root/sorc/mist/src/mist/utils/.
-    # Workaround for Increment print including halo points (i-jedi PR TBD)
-    cp $dir_root/sorc/_workaround_/i-jedi/Increment.cc  $dir_root/sorc/i-jedi/src/ijedi/Increment/.
   fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else
