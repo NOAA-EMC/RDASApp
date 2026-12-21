@@ -2385,6 +2385,9 @@ if (write_comm /= MPI_COMM_NULL) then
     endif
   endif
   if (allocated(global_chksums)) deallocate(global_chksums)
+
+  ! Restore the default netCDF-C alignment (the setting is global and would pad later files)
+  rc = nc_set_alignment(int(1, c_int), int(1, c_int))
 endif ! write_comm
 
 ! Release everything this call created: all requests have completed and all files are
