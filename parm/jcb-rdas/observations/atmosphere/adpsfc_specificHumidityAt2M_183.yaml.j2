@@ -271,69 +271,6 @@
       action:
         name: reduce obs space
 
-    # Create temporary ObsErrorData
-    - filter: Variable Assignment
-      identifier:
-        name: "VariableAssignment_create_temporary_ObsErrorData"
-        logging: {{ obs_filter_logging | default(true) }}
-      apply at iterations: 0,1
-      where:
-      - variable: ObsType/specificHumidityAt2M
-        is_in: 183
-      assignments:
-      - name: TempObsErrorData/specificHumidityAt2M
-        type: float
-        function:
-          name: ObsFunction/Arithmetic
-          options:
-            variables:
-            - name: ObsErrorData/specificHumidityAt2M
-      defer to post: true
-
-    # Set ObsError set "error parameter" if < "max value"
-    - filter: Perform Action
-      identifier:
-        name: "PerformAction_ermin_set"
-        logging: {{ obs_filter_logging | default(true) }}
-      apply at iterations: 0,1
-      filter variables:
-      - name: specificHumidityAt2M
-      action:
-        name: assign error
-        error parameter: 5.0
-      where:
-      - variable:
-          name: ObsErrorData/specificHumidityAt2M
-        maxvalue: 5.0
-      - variable:
-          name: ObsErrorData/specificHumidityAt2M
-        value: is_valid
-      - variable: ObsType/specificHumidityAt2M
-        is_in: 183
-      defer to post: true
-
-    # Set ObsError set "error parameter" if > "min value"
-    - filter: Perform Action
-      identifier:
-        name: "PerformAction_ermax_set"
-        logging: {{ obs_filter_logging | default(true) }}
-      apply at iterations: 0,1
-      filter variables:
-      - name: specificHumidityAt2M
-      action:
-        name: assign error
-        error parameter: 50.0
-      where:
-      - variable:
-          name: ObsErrorData/specificHumidityAt2M
-        minvalue: 50.0
-      - variable:
-          name: ObsErrorData/specificHumidityAt2M
-        value: is_valid
-      - variable: ObsType/specificHumidityAt2M
-        is_in: 183
-      defer to post: true
-
     # Gross Error Check
     - filter: Background Check
       identifier:
@@ -342,7 +279,14 @@
       apply at iterations: 0,1
       filter variables:
       - name: specificHumidityAt2M
-      threshold: 7.0
+      function absolute threshold:
+      - name: ObsFunction/ObsErrorBoundConventional
+        options:
+          obsvar: specificHumidityAt2M
+          obserr_bound_min: 0.05
+          obserr_bound_max: 0.50
+          obserr_bound_factor: 7.0
+          scale_by_qsat: true
       action:
         name: reject
       where:
@@ -360,31 +304,19 @@
       apply at iterations: 0,1
       filter variables:
       - name: specificHumidityAt2M
-      threshold: 4.9
+      function absolute threshold:
+      - name: ObsFunction/ObsErrorBoundConventional
+        options:
+          obsvar: specificHumidityAt2M
+          obserr_bound_min: 0.05
+          obserr_bound_max: 0.50
+          obserr_bound_factor: 4.9
+          scale_by_qsat: true
       action:
         name: reject
       where:
       - variable: QualityMarker/specificHumidityAt2M
         is_in: 3
-      - variable: ObsType/specificHumidityAt2M
-        is_in: 183
-      defer to post: true
-
-    # Re-assign err ObsErrorData <--- TempObsErrorData after gross error check.
-    - filter: Perform Action
-      identifier:
-        name: "PerformAction_reassign_error_TempObsErrorData"
-        logging: {{ obs_filter_logging | default(true) }}
-      apply at iterations: 0,1
-      filter variables:
-      - name: specificHumidityAt2M
-      action:
-        name: assign error
-        error function: TempObsErrorData/specificHumidityAt2M
-      where:
-      - variable:
-          name: TempObsErrorData/specificHumidityAt2M
-        value: is_valid
       - variable: ObsType/specificHumidityAt2M
         is_in: 183
       defer to post: true
