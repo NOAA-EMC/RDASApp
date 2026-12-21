@@ -54,3 +54,17 @@ function(get_all_keys dict result)
     endforeach()
     set(${result} "${keys}" PARENT_SCOPE)
 endfunction()
+
+# Function to let users rerender a JCB-built ctest yaml in its run directory
+function(add_jcb_rerender casedir case src_yaml)
+    if(EXISTS "${src_yaml}/jcb-${case}.yaml")
+        file(COPY ${src_yaml}/jcb-${case}.yaml DESTINATION ${casedir})
+        file(CREATE_LINK ${CMAKE_CURRENT_FUNCTION_LIST_DIR}/ush/rerender_yaml.sh ${casedir}/rerender_yaml.sh SYMBOLIC)
+        # The mesonet use lists are read by the renderer
+        foreach(uselist gsd_sfcobs_uselist.txt gsd_sfcobs_provider.txt)
+            if(EXISTS "${src_yaml}/${uselist}")
+                file(CREATE_LINK ${src_yaml}/${uselist} ${casedir}/${uselist} SYMBOLIC)
+            endif()
+        endforeach()
+    endif()
+endfunction()

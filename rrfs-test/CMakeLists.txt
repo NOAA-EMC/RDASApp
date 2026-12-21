@@ -122,6 +122,7 @@ if(FV3_DYCORE)
 
          file(CREATE_LINK ${CMAKE_SOURCE_DIR}/rrfs-test/testoutput ${casedir}/testoutput SYMBOLIC)
          file(COPY ${src_yaml}/${case}.yaml DESTINATION ${casedir} )
+         add_jcb_rerender(${casedir} ${case} ${src_yaml})
          set(target_test ${case})
          ecbuild_add_test( TARGET ${target_test}
                       MPI      ${MPI_TASKS}
@@ -212,6 +213,7 @@ if(FV3_DYCORE AND BUILD_IJEDI)
 
          file(CREATE_LINK ${CMAKE_SOURCE_DIR}/rrfs-test/testoutput ${casedir}/testoutput SYMBOLIC)
          file(COPY ${src_yaml}/${case}.yaml DESTINATION ${casedir} )
+         add_jcb_rerender(${casedir} ${case} ${src_yaml})
          set(target_test ${case})
          ecbuild_add_test( TARGET ${target_test}
                       MPI      ${MPI_TASKS}
@@ -270,6 +272,7 @@ if(MPAS_DYCORE)
 	 file(GLOB bl_FILES "${src_casedir}/*.*BL")
 	 file(COPY ${bl_FILES} DESTINATION ${casedir})
 	 file(COPY ${src_yaml}/${case}.yaml DESTINATION ${casedir})
+	 add_jcb_rerender(${casedir} ${case} ${src_yaml})
          set(target_test ${case})
          ecbuild_add_test( TARGET ${target_test}
                       MPI      ${MPI_TASKS}
