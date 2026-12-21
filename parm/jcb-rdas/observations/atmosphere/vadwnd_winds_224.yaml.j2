@@ -23,16 +23,28 @@
 
   obs operator:
       name: VertInterp
-      vertical coordinate: air_pressure
-      observation vertical coordinate: pressure
+      vertical coordinate: height_above_mean_sea_level
+      observation vertical coordinate: height
       observation vertical coordinate group: MetaData
-      interpolation method: log-linear
+      interpolation method: linear
+      vertical coordinate backup: air_pressure
+      observation vertical coordinate backup: pressure
+      observation vertical coordinate group backup: MetaData
+      interpolation method backup: log-linear
       variables:
       - name: windEastward
       - name: windNorthward
 
   linear obs operator:
     name: VertInterp
+    vertical coordinate: height_above_mean_sea_level
+    observation vertical coordinate: height
+    observation vertical coordinate group: MetaData
+    interpolation method: linear
+    vertical coordinate backup: air_pressure
+    observation vertical coordinate backup: pressure
+    observation vertical coordinate group backup: MetaData
+    interpolation method backup: log-linear
 
   obs error:
     covariance model: diagonal
@@ -191,8 +203,6 @@
           name: ObsFunction/ObsErrorFactorConventional
           options:
             inflate variables: [windEastward]
-            test QCflag: QualityMarker
-            test QCthreshold: 3
             distance threshold: 0
             pressure: MetaData/pressure
 
@@ -212,8 +222,6 @@
           name: ObsFunction/ObsErrorFactorConventional
           options:
             inflate variables: [windNorthward]
-            test QCflag: QualityMarker
-            test QCthreshold: 3
             distance threshold: 0
             pressure: MetaData/pressure
 
@@ -373,10 +381,12 @@
           name: AbsObsValue/windEastward
         minvalue: 0
         maxvalue: 1
+        max_exclusive: true
       - variable:
           name: AbsObsValue/windNorthward
         minvalue: 0
         maxvalue: 1
+        max_exclusive: true
       - variable: ObsType/windEastward
         is_in: 224
       where operator: and
