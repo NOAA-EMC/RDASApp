@@ -186,26 +186,20 @@ namespace ijedi {
 
     const auto & comm = geom_.comm();
     const auto & fs   = this->fieldSet();
+    // Skip halo points when the geometry provides an "owned" mask
+    const atlas::Field * owned = geom_.fields().has("owned") ? &geom_.fields().field("owned")
+                                                             : nullptr;
     size_t maxNameLen = 0;
     for (const auto & var : this->variables()) {
       maxNameLen = std::max(maxNameLen, var.name().size());
     }
     for (const auto & var : this->variables()) {
-      const atlas::Field & field = fs.field(var.name());
-      if (geom_.fields().has("owned")) {
-        const atlas::Field owned = geom_.fields().field("owned");
-        const auto[globalMin, globalMax, rms] = fieldMinMaxRMS(comm, field, &owned);
-        os << std::endl
-           << std::left << std::setw(maxNameLen) << var.name()
-           << " : " << std::scientific << std::setprecision(10)
-           << "Min=" << globalMin << ", Max=" << globalMax << ", RMS=" << rms;
-      } else {
-        const auto[globalMin, globalMax, rms] = fieldMinMaxRMS(comm, field);
-        os << std::endl
-           << std::left << std::setw(maxNameLen) << var.name()
-           << " : " << std::scientific << std::setprecision(10)
-           << "Min=" << globalMin << ", Max=" << globalMax << ", RMS=" << rms;
-      }
+      const atlas::Field & field            = fs.field(var.name());
+      const auto[globalMin, globalMax, rms] = fieldMinMaxRMS(comm, field, owned);
+      os << std::endl
+         << std::left << std::setw(maxNameLen) << var.name()
+         << " : " << std::scientific << std::setprecision(10)
+         << "Min=" << globalMin << ", Max=" << globalMax << ", RMS=" << rms;
     }
   }
 
