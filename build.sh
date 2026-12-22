@@ -345,6 +345,7 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   cp ../sorc/_workaround_/fv3-jedi/fv3jedi_state_mod.F90    ../sorc/fv3-jedi/src/fv3jedi/State/.
 
   # Workaround for adding new variables when writing into existing restart files (no PR yet)
+  # and to reset the netCDF alignment after writing restarts (fv3-jedi PR1599)
   cp ../sorc/_workaround_/fv3-jedi/fv3jedi_io_fms2_mod.f90  ../sorc/fv3-jedi/src/fv3jedi/IO/FV3Restart/.
 
   # Workaround for ObsErrorFactorPressureCheck.cc and At2M (no PR yet)
@@ -382,8 +383,10 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
   fi
   # Copy workaround codes after mist is cloned (remove these as soon as PRs are merged)
   if [[ $BUILD_WORKAROUND == 'YES' ]]; then
-    # Workaround for field metadata of the vader GSI surface recipes (mist PR TBD)
+    # Workaround for field metadata of the vader GSI surface recipes (mist PR #67)
     cp $dir_root/sorc/_workaround_/mist/FieldConventions.cc  $dir_root/sorc/mist/src/mist/utils/.
+    # Workaround to reset the netCDF alignment after writing regional restarts (i-jedi PR #142)
+    cp $dir_root/sorc/_workaround_/i-jedi/FV3RegionalRestart.cc  $dir_root/sorc/i-jedi/src/ijedi/Io/fv3-restart/.
   fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else
