@@ -388,8 +388,6 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
   if [[ $BUILD_WORKAROUND == 'YES' ]]; then
     # Workaround for field metadata of the vader GSI surface recipes (mist PR #67)
     cp $dir_root/sorc/_workaround_/mist/FieldConventions.cc  $dir_root/sorc/mist/src/mist/utils/.
-    # Workaround to reset the netCDF alignment after writing regional restarts (i-jedi PR #142)
-    cp $dir_root/sorc/_workaround_/i-jedi/FV3RegionalRestart.cc  $dir_root/sorc/i-jedi/src/ijedi/Io/fv3-restart/.
   fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else
