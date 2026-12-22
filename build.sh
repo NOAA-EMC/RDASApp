@@ -354,6 +354,9 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Workaround for field metadata of the vader GSI surface recipes (fv3-jedi PR1598)
   cp ../sorc/_workaround_/fv3-jedi/FieldsMetadataDefault.h  ../sorc/fv3-jedi/src/fv3jedi/FieldMetadata/.
 
+  # Workaround to batch the column exchanges when collecting obs for output (ioda PR2011)
+  cp -r ../sorc/_workaround_/ioda/.  ../sorc/ioda/.
+
 fi
 
 # Build RDAS-specific tools (e.g. rdas_ua2u.x)
