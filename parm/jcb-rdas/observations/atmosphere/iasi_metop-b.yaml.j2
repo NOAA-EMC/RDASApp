@@ -155,8 +155,8 @@
     identifier:
       name: "VariableTransforms_radiance_to_brightness_temperature"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     Transform: SatBrightnessTempFromRad
     transform from:
       name: ObsValue/spectralRadiance
@@ -177,8 +177,8 @@
     identifier:
       name: "PerformAction_initial_error_assignment"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -286,8 +286,8 @@
     identifier:
       name: "BoundsCheck_online_domain_check"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -309,8 +309,8 @@
     identifier:
       name: "PerformAction_shortwave_daytime_water_check"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: 7024, 7027, 7029, 7032, 7038, 7043, 7046, 7049, 7069, 7072, 7076,
@@ -341,8 +341,8 @@
     identifier:
       name: "PerformAction_error_inflation_wavenumber"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -403,8 +403,8 @@
     identifier:
       name: "PerformAction_error_inflation_topography"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -468,8 +468,8 @@
     identifier:
       name: "PerformAction_error_inflation_model_top_transmittance"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -533,8 +533,8 @@
     identifier:
       name: "BoundsCheck_min_residual_cloud_detection"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -560,8 +560,8 @@
     identifier:
       name: "BoundsCheck_land_surface_temperature_jacobian_check"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -587,8 +587,8 @@
     identifier:
       name: "BoundsCheck_near_sea_surface_temperature_retrieval_check"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -616,8 +616,8 @@
     identifier:
       name: "PerformAction_error_inflation_surface_jacobians"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -688,8 +688,8 @@
     identifier:
       name: "BackgroundCheck_gross_error_check"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
@@ -785,8 +785,8 @@
     identifier:
       name: "BoundsCheck_channel_useflag_check"
       logging: {{ obs_filter_logging | default(true) }}
-      diagnostic flag: true
-      diagnostic flag new: true
+      diagnostic flag: false
+      diagnostic flag new: false
     filter variables:
     - name: brightnessTemperature
       channels: *iasi_metop-b_channels
