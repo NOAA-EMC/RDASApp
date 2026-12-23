@@ -1,5 +1,8 @@
   io:
     filetype: fv3 restart
+    regional restart: true
+    lustre stripe size: {{lustre_stripe_size | default(4194304)}}
+    default output precision: {{default_output_precision | default("32bit")}}
     datapath: ./
     prepend files with date: false
     filename_core: {{ atmosphere_posterior_mean_prefix | default("analysis_ijedi_mean", true) }}.fv_core.res.tile1.nc
@@ -22,8 +25,8 @@
       skin_temperature_at_surface: {{skin_temperature_at_surface}}
       tslb: {{tslb}}
       smois: {{smois}}
-      eastward_wind_at_surface: {{eastward_wind_at_surface}}
-      northward_wind_at_surface: {{northward_wind_at_surface}}
+      eastward_wind_at_surface_adjacent_layer: {{eastward_wind_at_surface_adjacent_layer}}
+      northward_wind_at_surface_adjacent_layer: {{northward_wind_at_surface_adjacent_layer}}
       rain_water: {{rain_water}}
       snow_water: {{snow_water}}
       graupel: {{graupel}}

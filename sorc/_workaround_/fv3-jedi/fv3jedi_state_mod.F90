@@ -145,10 +145,10 @@ endif
 ! Workaround: update 10m eastward wind from lowest model level increment
 ! ----------------------------------------------------------------------
 
-if (hasfield(self%fields, 'eastward_wind_at_surface') .and. &
+if (hasfield(self%fields, 'eastward_wind_at_surface_adjacent_layer') .and. &
     hasfield(increment_fields, 'eastward_wind')) then
 
-  call self%get_field('eastward_wind_at_surface', u10m_state)
+  call self%get_field('eastward_wind_at_surface_adjacent_layer', u10m_state)
   call get_field(increment_fields, 'eastward_wind', u_inc)
 
   ksurf = self%npz
@@ -168,10 +168,10 @@ endif
 ! Workaround: update 10m northward wind from lowest model level increment
 ! ----------------------------------------------------------------------
 
-if (hasfield(self%fields, 'northward_wind_at_surface') .and. &
+if (hasfield(self%fields, 'northward_wind_at_surface_adjacent_layer') .and. &
     hasfield(increment_fields, 'northward_wind')) then
 
-  call self%get_field('northward_wind_at_surface', v10m_state)
+  call self%get_field('northward_wind_at_surface_adjacent_layer', v10m_state)
   call get_field(increment_fields, 'northward_wind', v_inc)
 
   ksurf = self%npz

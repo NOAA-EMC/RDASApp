@@ -967,6 +967,17 @@ nullify(d2r4ptr, d2r8ptr)
       call MPI_Abort(geom%f_comm%communicator(), 333, ierr)
     endif
 
+    ! Call nf90_var_par_access before anything other file inquiry to avoid runtime failures when reading
+    ! variables that hve filters applied (shuffle deflate etc.)
+    call check( nf90_inq_varid(ncioid, trim(adjustl(mype_varname)), var_id) )
+    iret = nf90_var_par_access(ncioid, var_id, nf90_independent)
+    if (iret /= nf90_noerr) then
+      write(6,'("read_restart_fields_reg: variable ",a," in file ",a," cannot be read independently: ",a)') &
+            trim(adjustl(mype_varname)), trim(FileNamesToProcess(mype_fileid)), trim(nf90_strerror(iret))
+      call flush(6)
+      call MPI_Abort(geom%f_comm%communicator(), 51, ierr)
+    endif
+
     ! Check this rank's variable before any data is read: it must exist, be at least the
     ! geometry's horizontal size, have the field's full number of levels (not just the
     ! levels this rank reads), and be stored as float or double.  Any mismatch aborts
@@ -996,15 +1007,6 @@ nullify(d2r4ptr, d2r8ptr)
       write(6,'("read_restart_fields_reg: ",a," in file ",a)') trim(errmsg), trim(FileNamesToProcess(mype_fileid))
       call flush(6)
       call MPI_Abort(geom%f_comm%communicator(), 48, ierr)
-    endif
-
-    call check( nf90_inq_varid(ncioid, trim(adjustl(mype_varname)), var_id) )
-    iret = nf90_var_par_access(ncioid, var_id, nf90_independent)
-    if (iret /= nf90_noerr) then
-      write(6,'("read_restart_fields_reg: variable ",a," in file ",a," cannot be read independently: ",a)') &
-            trim(adjustl(mype_varname)), trim(FileNamesToProcess(mype_fileid)), trim(nf90_strerror(iret))
-      call flush(6)
-      call MPI_Abort(geom%f_comm%communicator(), 51, ierr)
     endif
   endif ! read_comm
 
@@ -2383,6 +2385,9 @@ if (write_comm /= MPI_COMM_NULL) then
     endif
   endif
   if (allocated(global_chksums)) deallocate(global_chksums)
+
+  ! Restore the default netCDF-C alignment (the setting is global and would pad later files)
+  rc = nc_set_alignment(int(1, c_int), int(1, c_int))
 endif ! write_comm
 
 ! Release everything this call created: all requests have completed and all files are
@@ -2671,8 +2676,8 @@ if (trim(field%long_name) == 'air_pressure_at_surface') io_file = 'surface'
 if (trim(field%long_name) == 'geopotential_at_surface') io_file = 'core'
 
 ! Surface winds go in surface wind file
-if (trim(field%long_name) == 'eastward_wind_at_surface') io_file = 'surface_wind'
-if (trim(field%long_name) == 'northward_wind_at_surface') io_file = 'surface_wind'
+if (trim(field%long_name) == 'eastward_wind_at_surface_adjacent_layer') io_file = 'surface_wind'
+if (trim(field%long_name) == 'northward_wind_at_surface_adjacent_layer') io_file = 'surface_wind'
 
 ! Orog variables if name contains orog
 if (index(trim(field%long_name), 'orog') /= 0) io_file = 'orography'
