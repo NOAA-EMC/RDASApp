@@ -1,0 +1,91 @@
+- obs space:
+    name: gpsipw_totalPrecipitableWater_153
+    obsdatain:
+      engine:
+        type: H5File
+        obsfile: "data/obs/ioda_gpsipw.nc"
+        missing file action: "warn"
+    obsdataout:
+      empty obs space action: "{{ empty_obs_space_action }}"
+      write multiple files: {{ write_multiple_files | default(false) }}
+      engine:
+        type: H5File
+        obsfile: jdiag_gpsipw_totalPrecipitableWater_153.nc
+        allow overwrite: true
+    io pool:
+      max pool size: {{ max_pool_size | default(1) }}
+    observed variables: [totalPrecipitableWater]
+    simulated variables: [totalPrecipitableWater]
+
+  # SatTCWV integrates from the model surface in kg/m^2 (mm of liquid water).
+  obs operator:
+    name: SatTCWV
+  linear obs operator:
+    name: SatTCWV
+  # Recompute the RRFS elevation adjustment and cap before the gross check
+  # on each nonlinear pass. ObsBiasN stores the total correction added to H(x).
+  obs bias:
+    static bc:
+      predictors:
+      - name: gps_ipw
+        max innovation fraction: 0.10
+  obs error:
+    covariance model: diagonal
+
+  obs filters:
+  - filter: Domain Check
+    identifier:
+      name: "DomainCheck_gpsipw_report_and_time"
+      logging: {{ obs_filter_logging | default(true) }}
+    where:
+    - variable: ObsType/totalPrecipitableWater
+      is_in: 153
+    - variable: ObsValue/totalPrecipitableWater
+      value: is_valid
+      minvalue: 0.0
+    - variable: MetaData/stationElevation
+      value: is_valid
+    - variable: QualityMarker/totalPrecipitableWater
+      is_in: 0-3
+    - variable: MetaData/timeOffset
+      minvalue: -5400
+      maxvalue: 5400
+    action:
+      name: reduce obs space
+
+  - filter: Perform Action
+    identifier:
+      name: "PerformAction_iuse_check"
+      logging: {{ obs_filter_logging | default(true) }}
+    action:
+      name: {{ iuse_gpsipw_totalPrecipitableWater_153 | default("passivate", true) }}
+
+  # RRFS errtable for PW type 153, in mm
+  - filter: Perform Action
+    identifier:
+      name: "PerformAction_assign_gpsipw_error"
+      logging: {{ obs_filter_logging | default(true) }}
+    action:
+      name: assign error
+      error parameter: 2.0
+
+{% if use_online_domain_check | default(true) %}
+  - filter: Bounds Check
+    identifier:
+      name: "BoundsCheck_online_domain_check"
+      logging: {{ obs_filter_logging | default(true) }}
+    test variables:
+    - name: GeoVaLs/observable_domain_mask
+    minvalue: 0.0
+    maxvalue: 0.5
+    action:
+      name: reject
+{% endif %}
+  # RRFS convinfo gross factor of 7 gives a 14 mm threshold for a 2 mm error.
+  - filter: Background Check
+    identifier:
+      name: "BackgroundCheck_gross_error_check"
+      logging: {{ obs_filter_logging | default(true) }}
+    threshold: 7.0
+    action:
+      name: reject

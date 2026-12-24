@@ -10,6 +10,7 @@ This version:
   - Retains "reduce obs space" only when removing the full location is safe.
   - Prepends a universal "reject all" filter after location reduction.
   - Reads observed variables from each template instead of inferring them from filenames.
+  - Preserves input grouping and sorting, splitting ObsSpaces when these settings differ.
   - Preserves each template's nonlinear and linear observation-operator settings.
   - Uses Composite operators when the inputs require different operator configurations.
   - Splits incompatible same-variable operator settings into separate ObsSpaces by default.
@@ -132,6 +133,7 @@ class InputTemplate:
 
     path: Path
     variables: Tuple[str, ...]
+    obsgrouping: Tuple[str, ...]
     obs_operator: OperatorSpec
     linear_obs_operator: Optional[OperatorSpec]
     filter_section: FilterSection
@@ -163,7 +165,7 @@ class FilterMergeStats:
 
 @dataclass
 class ObsSpacePartition:
-    """A set of templates with compatible operators for every variable."""
+    """Templates with common input grouping and compatible operators for every variable."""
 
     templates: List[InputTemplate] = field(default_factory=list)
     variable_owners: dict = field(default_factory=dict)
@@ -193,7 +195,7 @@ def parse_args():
         help=(
             "How to handle one variable using incompatible operator settings: "
             "split into separate ObsSpaces (default), keep the first setting, "
-            "or stop with an error"
+            "or stop with an error. Different input grouping settings require split."
         ),
     )
     return parser.parse_args()
@@ -934,6 +936,41 @@ def can_combine_surface_temperatures(templates):
     return True
 
 
+def extract_obsgrouping(lines, path):
+    """Keep the active obsdatain.obsgrouping block, including any sort options."""
+
+    start = find_section(lines, "obsdatain")
+    if start is None:
+        return ()
+
+    parent_indent = leading_spaces(lines[start])
+    child_indent = None
+    grouping = []
+    for line in lines[start + 1:]:
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        indent = leading_spaces(line)
+        if indent <= parent_indent:
+            break
+        if child_indent is None:
+            child_indent = indent
+        if indent == child_indent:
+            if not stripped.startswith("obsgrouping:"):
+                if grouping:
+                    break
+                continue
+            if grouping:
+                raise CombineError(f"{path}: duplicate obsdatain.obsgrouping")
+            grouping.append(stripped)
+        elif grouping:
+            grouping.append(line[child_indent:].rstrip())
+
+    if len(grouping) == 1 and re.fullmatch(r"obsgrouping:\s*(?:#.*)?", grouping[0]):
+        raise CombineError(f"{path}: empty obsdatain.obsgrouping")
+    return tuple(grouping)
+
+
 def parse_input_templates(input_names):
     """Read and parse every input template once."""
 
@@ -951,6 +988,7 @@ def parse_input_templates(input_names):
             InputTemplate(
                 path=path,
                 variables=tuple(extract_observed_variables(lines, path)),
+                obsgrouping=extract_obsgrouping(lines, path),
                 obs_operator=extract_operator(lines, path),
                 linear_obs_operator=extract_operator(lines, path, linear=True),
                 filter_section=filter_section,
@@ -975,7 +1013,7 @@ def partition_inputs(templates):
         template_key = operator_key(template)
 
         for partition in partitions:
-            if partition.isolated:
+            if partition.isolated or partition.templates[0].obsgrouping != template.obsgrouping:
                 continue
             compatible = all(
                 variable not in partition.variable_owners
@@ -1713,6 +1751,16 @@ def build_reject_filter(obs_vars):
 def build_obs_space_yaml(templates, space_name, input_name, conflict_policy):
     """Build one ObsSpace entry from a compatible template partition."""
 
+    # Grouping applies to every variable, even when operators may use the first setting.
+    grouping = templates[0].obsgrouping
+    for template in templates[1:]:
+        if template.obsgrouping != grouping:
+            raise CombineError(
+                f"Incompatible obsdatain.obsgrouping in {templates[0].path.name} "
+                f"and {template.path.name}. Use --operator-conflict split."
+            )
+    grouping_block = "".join(f"           {line}\n" for line in grouping)
+
     obs_vars, operator_groups, warnings = collect_partition(
         templates,
         conflict_policy,
@@ -1746,11 +1794,7 @@ def build_obs_space_yaml(templates, space_name, input_name, conflict_policy):
              type: H5File
              obsfile: "data/obs/ioda_{input_name}.nc"
              missing file action: "warn"
-           obsgrouping:
-             group variables: ["stationIdentification"]
-             sort variable: "pressure"
-             sort order: "descending"
-         obsdataout:
+{grouping_block}         obsdataout:
            empty obs space action: "{{{{empty_obs_space_action}}}}"
            engine:
              type: H5File
@@ -1796,8 +1840,8 @@ def build_combined_yaml(input_names, output_name, conflict_policy):
     ]
     if len(partitions) > 1:
         header_lines.append(
-            f"# Generated {len(partitions)} ObsSpaces to preserve incompatible "
-            "same-variable operator settings"
+            f"# Generated {len(partitions)} ObsSpaces to preserve input grouping "
+            "and operator settings"
         )
 
     obs_spaces = []

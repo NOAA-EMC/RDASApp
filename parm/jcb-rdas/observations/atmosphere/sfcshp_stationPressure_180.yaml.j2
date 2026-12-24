@@ -130,6 +130,42 @@
       action:
         name: reduce obs space
 
+    # Preserve POB unless the GSI ship pressure correction applies.
+    - filter: Variable Assignment
+      identifier:
+        name: "DerivedStationPressure"
+        logging: {{ obs_filter_logging | default(true) }}
+      assignments:
+      - name: DerivedObsValue/stationPressure
+        type: float
+        source variable:
+          name: ObsValue/stationPressure
+
+    # GSI read_prepbufr.F90 uses PMO for zero observation height (ZOB).
+    # The 800-1200 hPa limits are exclusive and IODA stores pressure in Pa.
+    - filter: Variable Assignment
+      identifier:
+        name: "UseSeaLevelPressureAtZeroHeight"
+        logging: {{ obs_filter_logging | default(true) }}
+      where:
+      - variable: ObsType/stationPressure
+        is_in: 180
+      - variable: MetaData/height
+        value: is_valid
+        minvalue: 0
+        maxvalue: 0
+      - variable: ObsValue/pressureReducedToMeanSeaLevel
+        value: is_valid
+        minvalue: 80000.0
+        min_exclusive: true
+        maxvalue: 120000.0
+        max_exclusive: true
+      assignments:
+      - name: DerivedObsValue/stationPressure
+        type: float
+        source variable:
+          name: ObsValue/pressureReducedToMeanSeaLevel
+
 {% if use_online_domain_check | default(true) %}
     # Online regional domain check
     - filter: Bounds Check
