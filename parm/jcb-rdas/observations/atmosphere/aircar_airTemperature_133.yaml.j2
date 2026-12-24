@@ -108,6 +108,20 @@
       action:
         name: reduce obs space
 
+{% if aircraft_rejects is defined and aircraft_rejects.airTemperature | default([]) %}
+    - filter: RejectList
+      identifier:
+        name: "RejectList_aircraft_station_check"
+        logging: {{ obs_filter_logging | default(true) }}
+      filter variables:
+      - name: airTemperature
+      where:
+      - variable: MetaData/stationIdentification
+        is_in: {{ aircraft_rejects.airTemperature | tojson }}
+      action:
+        name: reject
+{% endif %}
+
     # Duplicate Check
     - filter: DuplicateThinning
       identifier:
