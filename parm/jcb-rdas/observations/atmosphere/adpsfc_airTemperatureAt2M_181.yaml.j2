@@ -365,7 +365,65 @@
         is_in: 181
       defer to post: true
 
-    # Gross Error Check
+    # GSI setupt.f90 (i_sfct_gross=1): use the signed, adjusted O-H(x).
+    - filter: Variable Assignment
+      identifier:
+        name: "VariableAssignment_surface_temperature_gross_threshold"
+        logging: {{ obs_filter_logging | default(true) }}
+      apply at iterations: 0,1
+      defer to post: true
+      where:
+      - variable: ObsType/airTemperatureAt2M
+        is_in: 181
+      assignments:
+      - name: DerivedMetaData/signedDeparture
+        type: float
+        function:
+          name: ObsFunction/Arithmetic
+          options:
+            variables:
+            - name: DerivedObsValue/airTemperatureAt2M
+            - name: HofX/airTemperatureAt2M
+            coefs: [1.0, -1.0]
+      - name: DerivedMetaData/grossCheckThreshold
+        type: float
+        function:
+          name: ObsFunction/ElementMultiply
+          options:
+            variables:
+            # Reduce cgross by 30% for quality marker 3.
+            - name: ObsFunction/Conditional
+              options:
+                defaultvalue: 5.0
+                cases:
+                - where:
+                  - variable: QualityMarker/airTemperatureAt2M
+                    is_in: 3
+                  value: 3.5
+            # Below 5 C and negative departure: 2.4. Either alone: 1.4.
+            - name: ObsFunction/Conditional
+              options:
+                defaultvalue: 1.0
+                firstmatchingcase: true
+                cases:
+                - where:
+                  - variable: HofX/airTemperatureAt2M
+                    maxvalue: 278.15
+                    max_exclusive: true
+                  - variable: DerivedMetaData/signedDeparture
+                    maxvalue: 0.0
+                    max_exclusive: true
+                  value: 2.4
+                - where operator: or
+                  where:
+                  - variable: HofX/airTemperatureAt2M
+                    maxvalue: 278.15
+                    max_exclusive: true
+                  - variable: DerivedMetaData/signedDeparture
+                    maxvalue: 0.0
+                    max_exclusive: true
+                  value: 1.4
+
     - filter: Background Check
       identifier:
         name: "BackgroundCheck_gross_error_check"
@@ -373,30 +431,10 @@
       apply at iterations: 0,1
       filter variables:
       - name: airTemperatureAt2M
-      threshold: 5.0
+      threshold: DerivedMetaData/grossCheckThreshold
       action:
         name: reject
       where:
-      - variable: QualityMarker/airTemperatureAt2M
-        is_not_in: 3
-      - variable: ObsType/airTemperatureAt2M
-        is_in: 181
-      defer to post: true
-
-    # Gross Error Check: cgross*0.7 if QualityMarker=3
-    - filter: Background Check
-      identifier:
-        name: "BackgroundCheck_gross_error_check_0.7"
-        logging: {{ obs_filter_logging | default(true) }}
-      apply at iterations: 0,1
-      filter variables:
-      - name: airTemperatureAt2M
-      threshold: 3.5
-      action:
-        name: reject
-      where:
-      - variable: QualityMarker/airTemperatureAt2M
-        is_in: 3
       - variable: ObsType/airTemperatureAt2M
         is_in: 181
       defer to post: true
