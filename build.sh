@@ -354,6 +354,17 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Scale conventional humidity gross-check bounds by saturation specific humidity.
   cp ../sorc/_workaround_/ufo/ObsErrorBoundConventional.{cc,h} ../sorc/ufo/src/ufo/filters/obsfunctions/.
 
+  # GPS IPW static predictor. Register once, including on incremental builds.
+  predictors=../sorc/ufo/src/ufo/predictors
+  cp ../sorc/_workaround_/ufo/GpsIpwCorrection.cc "$predictors/"
+  if ! grep -Fqx '  GpsIpwCorrection.cc' "$predictors/CMakeLists.txt"; then
+    sed -i '/^  PredictorBase\.cc$/a\  GpsIpwCorrection.cc' "$predictors/CMakeLists.txt"
+    grep -Fqx '  GpsIpwCorrection.cc' "$predictors/CMakeLists.txt" || {
+      echo "Cannot register GpsIpwCorrection.cc in UFO" >&2
+      exit 1
+    }
+  fi
+
   # Publish the scaled 10 m wind under the surface-wind name required by CRTM (no PR yet).
   cp ../sorc/_workaround_/vader/WindSpeedAt10m_B.cc ../sorc/vader/src/vader/betaNames_CRTMRecipes/.
 
